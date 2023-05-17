@@ -88,6 +88,15 @@ Para verificar la correcta asignación de información de direccionamiento por D
 
 #### 3.2.1 Configuración avanzada controlador
 
+Para la configuración avanzada del controlador, una vez ingresada la información del login y hecho el login en la plataforma, se abrirá la herramienta para la configuración avanzada del controlador.
+
+![Imagen 11](https://github.com/Sloac21/ProyectoFinalRedes/blob/1f8ae4bbff07692ff7b3dd5e2e7cec5ddcf4df79/Configuracion%20Controlador.png)
+> Imagen 11 - Configuración avanzada controlador.
+
+Estando ya en esta herramienta, se deben realizar diferentes pasos para el correcto funcionamiento del controlador, siendo el primero la creación de una instancia preliminar de cada una de las Vlans con su respectivo numero utilizadas en la red "campus". A su vez, configurar que todas estén asignadas al puerto 1. Es decir, a la conexión entre el switch 3 y el controlador. El segundo paso es asignar el nombre de la red, entrar al apartado de seguridad y configurar la información de seguridad necesaria para el controlador. Realizado este paso, se debe seleccionar la instancia creada anteriormente.
+
+#### 3.2.2 Configuración avanzada access point
+
 Para lograr la configuración avanzada se utilizó una serie de pasos indicados en la lectura recomendada Switch Config[2]. En esencia, consistía en la configuración de los puertos asignados de modo de acceso o mayormente conocidos como el modo troncal a cada puerto; todo esto a partir de la distribución indicada en la tabla de asignaciones de VLAN[1]. Por medio de los comandos "switchport mode access", "switchport mode trunck". 
 
 Seguidamente, se realizó la creación de las diferentes VLAN y la asignación de sus respectivos nombres (VLAN 20: Estudiantes, VLAN 35: Biblioteca, VLAN 40: Cuerpo docente, VLAN 55: Servicio técnico y VLAN 99: Nativa) por medio del comando "name _nombre_". Por último, se asignaron los puertos a cada una de las VLAN (siguiendo nuevamente la tabla de asignaciones), el paso a paso consiste en ingresar a la interface (puertos) utilizando el comando "interface range fa0/#-#" para luego asignar esa serie de puertos a la VLAN requerida utilizando el comando "switchport access VLAN #", este proceso se debe realizar para cada una de las VLANs. Cabe resaltar, que para lograr la asignación de los puertos a la VLAN de gestión (VLAN 99) se realiza, además de los pasos anteriormente mencionados, los comandos "swichtport mode trunk" el "switchport trunk native VLAN 99". Para así finalizar con la configuración de la interfaz de gestión donde se le asigna a la VLAN 99, la dirección Ip y las máscaras de subred que se encuentran indicadas en la tabla de direccionamiento[1].
