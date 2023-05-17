@@ -26,7 +26,7 @@ En la siguiente imagen (Imagen 1) los dispositivos terminales (o hosts) se ident
 
 Una vez organizada y clasificada la topología de red, el grupo de trabajo se dispuso a realizar un repaso y revisión al cableado estructurado que había sido utilizado en anteriores laboratorios para el curso de Redes. Dado que se ha trabajado a partir de este cableado estructurado durante el curso, fue sencillo de ensamblar e identificar los cambios necesarios para la topología dada. El cableado estructurado consistía inicialmente en realizar las conexiones desde los PC's (entradas FastEthernet) hasta cada montura de pared Jack 3. Una vez realizado este paso, se hicieron las conexiones desde el PunchDown 3 hasta cualquiera de los PunchDown del PatchPannel B. Es oportuno aclarar que este se encontraba en el Rack 1 y las conexiones realizadas fueron hechas utilizando cable de cobre. Con el fin de que los PunchDowns mantuvieran una lógica secuencial y un orden establecido en el cableado, el grupo de trabajo realizó un meticuloso trabajo obteniendo que el número de montura de pared "n" correspondiera al numero de PunchDown "m", donde fueron numerados de derecha a izquierda en el PatchPannel. Obteniendo así que la montura numero 0 se conectara al PunchDown numero 0 y así consecutivamente con todas las conexiones. Para finalizar, se realizó el cableado entre los racks por medio de los PatchPannels de interconexión (1, 2, 3 y 4). En la siguiente tabla de puede ilustrar las conexiones anteriormente explicadas (Tabla 1).
 
-![Tabla 1 ](https://github.com/Sloac21/WikiLab2/blob/7f627d941d85f8d9dfd2954aabe4fd760179d73b/Tabla%20distribucion%20patchpannels%20de%20interconexion.png)
+![Tabla 1](https://github.com/Sloac21/WikiLab2/blob/7f627d941d85f8d9dfd2954aabe4fd760179d73b/Tabla%20distribucion%20patchpannels%20de%20interconexion.png)
 > Tabla 1 - Disposición PunchDowns de PatchPannels de Interconexión.
 
 
@@ -84,7 +84,9 @@ Para verificar la correcta asignación de información de direccionamiento por D
 ![Imagen 10](https://github.com/Sloac21/ProyectoFinalRedes/blob/810e1794c1f5bf227944d2473f8590b03445ee66/Config%20Basica%20PC2.png)
 > Imagen 10 - Verificación DHCP. 
 
-### 3.2 Configuración avanzada y creación de VLANs
+### 3.2 Configuración avanzada y creación de VLANs.
+
+#### 3.2.1 Configuración avanzada controlador
 
 Para lograr la configuración avanzada se utilizó una serie de pasos indicados en la lectura recomendada Switch Config[2]. En esencia, consistía en la configuración de los puertos asignados de modo de acceso o mayormente conocidos como el modo troncal a cada puerto; todo esto a partir de la distribución indicada en la tabla de asignaciones de VLAN[1]. Por medio de los comandos "switchport mode access", "switchport mode trunck". 
 
