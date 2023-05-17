@@ -109,29 +109,14 @@ Una vez finalizada la configuracion avanzada del controlador para el correcto fu
 
 Una vez realizada la configuracion basica del servidor DHCP se deve de acceder al apartado de services del mismo y acticvar los servicios de DHCP en el puero deseado. Al realizar esta activacion se devera de añadir cada una de las Vlans de la red Campues en este apartado. Cada una de ellas devera ser agregada con la siguiente informacion: puerta de enlace,DNS server, primera Ip, mascara de sub red y numero de usuarios. Una vez asiganada esta infromacion de direccionamiento se devera agregar cada una de las Vlans con el mismos proceso hasta completar las 4 nesesarias (VLAN: 20, 35, 40 y 55).
 
-![Imagen 13](https://github.com/Sloac21/ProyectoFinalRedes/blob/f4a2b045a0d8bcf03a9923497c8129eba1e30db6/Acces%20Point%20Conecciones.png)
+![Imagen 13](https://github.com/Sloac21/ProyectoFinalRedes/blob/ac19406f80b219796f8f64468fe5028ac0fea518/Asignacion%20Vlans%20servidor%20DHCP.png)
 > Imagen 13 -Creacion y asignacion de Vlans Servidor DHCP.
 
+#### 3.2.3 Configuracion Avanzada Lan servidores
 
-Para lograr la configuración avanzada se utilizó una serie de pasos indicados en la lectura recomendada Switch Config[2]. En esencia, consistía en la configuración de los puertos asignados de modo de acceso o mayormente conocidos como el modo troncal a cada puerto; todo esto a partir de la distribución indicada en la tabla de asignaciones de VLAN[1]. Por medio de los comandos "switchport mode access", "switchport mode trunck". 
-
-Seguidamente, se realizó la creación de las diferentes VLAN y la asignación de sus respectivos nombres (VLAN 20: Estudiantes, VLAN 35: Biblioteca, VLAN 40: Cuerpo docente, VLAN 55: Servicio técnico y VLAN 99: Nativa) por medio del comando "name _nombre_". Por último, se asignaron los puertos a cada una de las VLAN (siguiendo nuevamente la tabla de asignaciones), el paso a paso consiste en ingresar a la interface (puertos) utilizando el comando "interface range fa0/#-#" para luego asignar esa serie de puertos a la VLAN requerida utilizando el comando "switchport access VLAN #", este proceso se debe realizar para cada una de las VLANs. Cabe resaltar, que para lograr la asignación de los puertos a la VLAN de gestión (VLAN 99) se realiza, además de los pasos anteriormente mencionados, los comandos "swichtport mode trunk" el "switchport trunk native VLAN 99". Para así finalizar con la configuración de la interfaz de gestión donde se le asigna a la VLAN 99, la dirección Ip y las máscaras de subred que se encuentran indicadas en la tabla de direccionamiento[1].
-
-Una vez acabado el procedimiento mencionado anteriormente, para verificar la configuración y creación de las VLAN se pueden utilizar diversos comandos. Para este caso, utilizaremos el comando "show vlan brief" (Imagen 5) y "show running-config" (Imagen 6) para verificar la asignación de puertos y la correcta creación de las VLANs, al igual, que la asignación de Ip's y mascaras de subred respectivamente. Cabe resaltar que utilizando el comando "show running-config" es otra forma de verificar la asignación de puertos pero no tan resumida y organizado como "show vlan brief"[3].
-
-![Imagen 5](https://github.com/Sloac21/WikiLab3/blob/12936cdd43fb6949d150d4b09232b09d17380424/Imagen%205%20Redes.png)
-> Imagen 5 - Verificación VLANs switch.
-
-![Imagen 6](https://github.com/Sloac21/WikiLab3/blob/12936cdd43fb6949d150d4b09232b09d17380424/Imagen%206%20Redes.png)
-> Imagen 6 - Verificación direccionamiento Switch.
-
-Por último, la configuración del router. Para esta, se utilizó de igual forma los pasos dados en la lectura recomendada "Switch-Basic configuration" en la cual se nos hace mención de los siguientes pasos: crear y configurar las sub interfaces para las diferentes VLAN que ser configurado previamente en los switches, lo que se logró accediendo a la sub-interfaz utilizando el comando "interface fa0/0.#". Luego se ejecuta el comando "encapsulation dot1q #" (en la Vlan de gestión 99 podremos native al final) y para terminar se asignara la dirección ip y mascara de subred con el siguiente comando "ip address #.#.#.#  #.#.#.#", donde en este caso será la puerta de enlace para los dispositivos de cada Vlan.
-
-Para verificar, solo es necesario utilizar el comando "show runnin-config" como se muestra en la Imagen 7 donde se puede observar que fue asignado de manera correcta.
+Una vez realizada la configuracion basica de los servidores DNS y WEB se puede dar paso a la configuracion avanzada. EL primer paso es entrar al apartado se servicios del servidor WEB y activar el apartado HTTP(puerto 80) y desactivar el apartado HTTPS. Una vez hecha esta activacion se devera subir los archivos Html, css y imagenes utilizadas para la pagina WEB hecha.
 
 
-![Imagen 7](https://github.com/Sloac21/WikiLab3/blob/8f706d95a2c449800effe802d6848c669ad251f8/Imagen%207%20Redes.png)
-> Imagen 7 - Verificación Sub-Interfaces Router.
 
 
 ### 3.4 Verificación General 
