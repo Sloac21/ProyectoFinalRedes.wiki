@@ -55,9 +55,11 @@ Finalmente, un proceso aun mas simple se siguio para el espacio dado para la red
 > Imagen 3 - Tabla de subneteo.
 
 
-Para realizar el subneteo se contaban con muchos caminos y rutas posibles para lograrlo. Sin embargo, el grupo decidió ceñirse la los requerimientos de la forma más puntual posible, esto con el fin de optimizar el espacio de direccionamiento dado y así pensando a futuro tener un buen espacio disponible a cualquier cambio deseado, tal como el crecimiento del numero de departamentos, es decir más VLANS. El procedimiento que se realizó para lograr esto fue utilizando una mascara de subred variable, en otras palabras, para las tres VLANS de 950 usuarios usamos /22 obteniendo 1022 clientes (host) disponibles para asignar. Por otro lado, en las dos VLANS de 254 usamos /24 obteniendo exactamente 254 clientes (host) disponibles para asignar. Al realizar esto, podemos decir que se logró ser lo más exacto posible con el numero de clientes disponibles, previendo cualquier cambio que pueda surgir en el futuro. Dicho anteriormente, uno de los aspectos mas importantes a mencionar y resaltar es que las máscaras de subred utilizadas son variables, por lo cual el espacio utilizado está optimizado de la mayor forma posible. Con el fin de utilizar de la manera más eficiente el espacio de direccionamiento dado y estar preparados de la mejor manera para futuros imprevistos o cambios  dados en la compañía. El proceso realizado se pude ver en detalle en el anexo numero 4 [4]. Finalmente, a partir del subneteo realizado se construyó la tabla de direccionamiento (Imagen 3), una herramienta clave para la configuración de direccionamiento de los dispositivos utilizados en la practica.
+#### Direccionamiento
 
-![Image 3](https://github.com/Sloac21/WikiLab3/blob/b052f2f4e96bf86e157b9e5d871896803b726220/Tabla%20Direccionamiento.jpg)
+A partir del subneteo realizado y de tomar en cuenta la tabla de asignaciones VLANs brindada en el documento guia del proyecto[1] se contruyo una tabla de direccionamiento, la cual describe la informacion de direccionamiento de cada uno de los Host y Switches asignada manualmente, ademas de los dispositivos configurados de forma dinamica utilizando el protocolo DHCP. Cabe recalcar que a pesar de que ciertos dispositivos se les asigna su informacion dinamicamente utilizando dicho protocolo, y se indica en la tabla con la palabra "DHCP", aun asi se ingresan datos como el default gateaway, mascara de subred y servidor DNS ya que a pesar de que esta informacion, como ya se dijo, se asigna dinamicamente los datos mencionados no varian a menos de que los dispositivos sean manualmente desconectados y cambiados de interfaz en los switches a los cuales se encuentran asignados (de esta forma cambiando a otra VLAN) y, consecuentemente, cambiando su informacion de mascara de subred y default gateaway. Esta tabla se ilustra en la Imagen 4.
+
+![Image 4](https://github.com/Sloac21/WikiLab3/blob/b052f2f4e96bf86e157b9e5d871896803b726220/Tabla%20Direccionamiento.jpg)
 > Imagen 4 - Tabla de Direccionamiento.
 
  
@@ -206,7 +208,7 @@ En síntesis, el exitoso montaje y simulación de la sala de red LAN fue clave p
 ***
 ## 7. Referencias
 
-[1] J. M. Aranda, "Simulación red LAN", 2023, Práctica de Laboratorio No. 2 Configuración y simulación de Red LAN, Chía, Colombia.
+[1] J. M. Aranda, "Proyecto Final", 2023, Documento Proyecto Final, Chía, Colombia.
 
 [2] J. M. Aranda, "Lecture#3", Cisco Switch - Basic configuration. Slides, Chía, Colombia, Content Library.
 
