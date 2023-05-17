@@ -105,7 +105,13 @@ Una vez finalizada la configuracion avanzada del controlador para el correcto fu
 > Imagen 12 - Acces Point Conecciones.
 
 
-#### 3.2.2 Configuración avanzada
+#### 3.2.2 Configuración avanzada DHCP
+
+Una vez realizada la configuracion basica del servidor DHCP se deve de acceder al apartado de services del mismo y acticvar los servicios de DHCP en el puero deseado. Al realizar esta activacion se devera de añadir cada una de las Vlans de la red Campues en este apartado. Cada una de ellas devera ser agregada con la siguiente informacion: puerta de enlace,DNS server, primera Ip, mascara de sub red y numero de usuarios. Una vez asiganada esta infromacion de direccionamiento se devera agregar cada una de las Vlans con el mismos proceso hasta completar las 4 nesesarias (VLAN: 20, 35, 40 y 55).
+
+![Imagen 13](https://github.com/Sloac21/ProyectoFinalRedes/blob/f4a2b045a0d8bcf03a9923497c8129eba1e30db6/Acces%20Point%20Conecciones.png)
+> Imagen 13 -Creacion y asignacion de Vlans Servidor DHCP.
+
 
 Para lograr la configuración avanzada se utilizó una serie de pasos indicados en la lectura recomendada Switch Config[2]. En esencia, consistía en la configuración de los puertos asignados de modo de acceso o mayormente conocidos como el modo troncal a cada puerto; todo esto a partir de la distribución indicada en la tabla de asignaciones de VLAN[1]. Por medio de los comandos "switchport mode access", "switchport mode trunck". 
 
