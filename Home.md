@@ -197,21 +197,20 @@ Para la configuracion del Cloud el cual actua como la representacion del interne
 
 ##### 3.2.6.2 RIPv2
 
-Para configurar los router para que soportaran el enrutamiento RIPV2 se tuvo que realizar los siguientes pasos. El primero siendo ingresar al router e ingresar al command line interface donde por medio del comando show ip route se nos desplegara las redes que estan conectadas directamente al router; estas se pueden identificar con el identificador C. Una vez identificadas estas redes utilizando los siguientes comandos podremos activar el RIPV2.
+Para configurar los router para que soportaran el enrutamiento RIPV2 se tuvo que realizar los siguientes pasos. El primero siendo ingresar al router e ingresar al command line interface donde por medio del comando show ip route se nos desplegara las redes que estan conectadas directamente al router; estas se pueden identificar con el identificador "C". Una vez identificadas estas redes utilizando los siguientes comandos podremos activar el RIPV2.
 
 Router rip
 
 version 2
 
-network: y se podra la direcciones de las redes que aparescan con el identicador C
+network: y se podra la direcciones de las redes que aparescan con el identicador "C"
 
-Este proceso de devera realizar en cada unos de los router que requieran soportar este enrutamiento, añadiendo las redes que aparzcan como se menciono anteriormente con C y utilizando los comandos mencionados.
+Este proceso de devera realizar en cada unos de los router que requieran soportar este enrutamiento, añadiendo las redes que aparzcan como se menciono anteriormente con "C" y utilizando los comandos mencionados.
 
-![Imagen 20]()
+![Imagen 20](https://github.com/Sloac21/ProyectoFinalRedes/blob/807aa16d53a9e1e577983ec4c55fc3580929b8f5/Config%20Avanzada%20Ip%20Route.png)
 > Imagen 20 -Ejemplo configuracion RIPV2 en un Router.
 
-
-
+En este caso del ejemplo(Imagen20), el paso a paso a seguir seria: show ip route, observar las redes concenctadas con el identificador "C" y prceder a utilizar los comandos: Router rip, version 2, network 11.130.3.0, network... hasta haber completado todas las redes requeridas. Una vez realizdo este proceso en los routers estos se encargaran de intercambiar informacion entre ellos sobres las redes disponibles en cada uno de ellos.
 
 ### 3.4 Verificación General 
 
