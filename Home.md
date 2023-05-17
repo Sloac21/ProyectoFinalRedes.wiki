@@ -98,7 +98,7 @@ Para verificar que se asignó esta información de manera correcta a aquellos di
 > Imagen 7 - Verificación direccionamiento servidor DNS.
 
 ![Imagen 8](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/SW%20ISP%20Config%20Basica.png)
-> Imagen 8 - Verificación direccionamiento switch ISP.
+> Imagen 8 - Verificación direccionamiento router ISP.
 
 ![Imagen 9](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/HomeGateaway%20Config%20Basica.png)
 > Imagen 9 - Verificación direccionamiento Home Gateway.
@@ -147,6 +147,16 @@ Finalizada la configuración del servidor WEB se debe de configurar el servidor 
 
 ![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/3eff7a1b841dd1edf986f7f64d08dce28b81fb5f/Config%20Avanzada%20Servidor%20DNS.png)
 > Imagen 15 -Configuración Servidor DNS.
+
+#### 3.2.4 Configuracion Avanzada Mi Casa Inteligente (Iot)
+
+Para la configuracion avanzada de Mi casa Inteligente y que funcionaran los dispositivos Iot se tuvo que realizar varios pasos para su correcto funcionamiento. El primer paso siendo la configuracion del HomeGateaway, el cual es el dispositivo central y mas importante para el correcto funcionamiento. Dado que es al cual se le concectaran de manera inalambrica los dipositivos Iot y host,al igual, que el dipositivo que les dara salida al cloud(internet) a dichos elementos. Es por esta razon que el Homegateaway se le configuraron dos informaciones de direccionamiento una para la comunicacion con el internet y la otra para la comunicacion entre la misma LAN.
+
+![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/3eff7a1b841dd1edf986f7f64d08dce28b81fb5f/Config%20Avanzada%20Servidor%20DNS.png)
+> Imagen 15 -Configuración LAN Homegateaway.
+
+![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/3eff7a1b841dd1edf986f7f64d08dce28b81fb5f/Config%20Avanzada%20Servidor%20DNS.png)
+> Imagen 15 -Configuración Internet Homegateway.
 
 
 ### 3.4 Verificación General 
