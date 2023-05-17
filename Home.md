@@ -85,8 +85,8 @@ Para verificar la correcta asignación de información de direccionamiento por D
 ![Imagen](https://github.com/Sloac21/ProyectoFinalRedes/blob/2a121e0af6cf3e7972f2dcd290bcd1f94bedbca1/Config%20Basica%20Servidor%20DHCP%202.png)
 > Imagen 10 - Asignacion IP mascara de subred y puerta de enlace.
 
-![Imagen 10](https://github.com/Sloac21/ProyectoFinalRedes/blob/810e1794c1f5bf227944d2473f8590b03445ee66/Config%20Basica%20PC2.png)
-> Imagen 10 - Verificación DHCP. 
+![Imagen 11](https://github.com/Sloac21/ProyectoFinalRedes/blob/810e1794c1f5bf227944d2473f8590b03445ee66/Config%20Basica%20PC2.png)
+> Imagen 11 - Verificación DHCP en PC 2. 
 
 ### 3.2 Configuración avanzada y creación de VLANs.
 
@@ -94,10 +94,15 @@ Para verificar la correcta asignación de información de direccionamiento por D
 
 Para la configuración avanzada del controlador, una vez ingresada la información del login y hecho el login en la plataforma, se abrirá la herramienta para la configuración avanzada del controlador.
 
-![Imagen 11](https://github.com/Sloac21/ProyectoFinalRedes/blob/1f8ae4bbff07692ff7b3dd5e2e7cec5ddcf4df79/Configuracion%20Controlador.png)
-> Imagen 11 - Configuración avanzada controlador.
+![Imagen 12](https://github.com/Sloac21/ProyectoFinalRedes/blob/1f8ae4bbff07692ff7b3dd5e2e7cec5ddcf4df79/Configuracion%20Controlador.png)
+> Imagen 12 - Configuración avanzada controlador.
 
 Estando ya en esta herramienta, se deben realizar diferentes pasos para el correcto funcionamiento del controlador, siendo el primero la creación de una instancia preliminar de cada una de las Vlans con su respectivo numero utilizadas en la red "campus". A su vez, configurar que todas estén asignadas al puerto 1. Es decir, a la conexión entre el switch 3 y el controlador. El segundo paso es asignar el nombre de la red, entrar al apartado de seguridad y configurar la información de seguridad necesaria para el controlador. Realizado este paso, se debe seleccionar la instancia creada anteriormente.
+
+Una vez finalizada la configuracion avanzada del controlador para el correcto funcionamiento del access point se debe de asignar la IP del controlador en el mismo con el fin de interconectar estos dos dispositivos y se pueden conectar de manera inalambriaca a la red los dispositivos.
+
+![Imagen 12](https://github.com/Sloac21/ProyectoFinalRedes/blob/1f8ae4bbff07692ff7b3dd5e2e7cec5ddcf4df79/Configuracion%20Controlador.png)
+> Imagen 12 - Acces Point Conecciones.
 
 
 #### 3.2.2 Configuración avanzada
