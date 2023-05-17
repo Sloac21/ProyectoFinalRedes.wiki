@@ -59,7 +59,7 @@ Finalmente, un proceso aun mas simple se siguio para el espacio dado para la red
 
 A partir del subneteo realizado y de tomar en cuenta la tabla de asignaciones VLANs brindada en el documento guia del proyecto[1] se contruyo una tabla de direccionamiento, la cual describe la informacion de direccionamiento de cada uno de los Host y Switches asignada manualmente, ademas de los dispositivos configurados de forma dinamica utilizando el protocolo DHCP. Cabe recalcar que a pesar de que ciertos dispositivos se les asigna su informacion dinamicamente utilizando dicho protocolo, y se indica en la tabla con la palabra "DHCP", aun asi se ingresan datos como el default gateaway, mascara de subred y servidor DNS ya que a pesar de que esta informacion, como ya se dijo, se asigna dinamicamente los datos mencionados no varian a menos de que los dispositivos sean manualmente desconectados y cambiados de interfaz en los switches a los cuales se encuentran asignados (de esta forma cambiando a otra VLAN) y, consecuentemente, cambiando su informacion de mascara de subred y default gateaway. Esta tabla se ilustra en la Imagen 4.
 
-![Image 4](https://github.com/Sloac21/WikiLab3/blob/b052f2f4e96bf86e157b9e5d871896803b726220/Tabla%20Direccionamiento.jpg)
+![Image 4](https://github.com/Sloac21/ProyectoFinalRedes/blob/main/Tabla%20direccionamiento.png)
 > Imagen 4 - Tabla de Direccionamiento.
 
  
