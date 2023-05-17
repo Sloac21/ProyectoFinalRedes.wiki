@@ -58,18 +58,26 @@ Para realizar el subneteo se contaban con muchos caminos y rutas posibles para l
 
 Para comenzar con la configuración básica de los dispositivos de la topología, el primer paso es configurar la información de direccionamiento de los switches, routers, servidores, access point, controlador y hosts a partir de la tabla de direccionamiento obtenida al realizar el subneteo (ver 2.3).
 
-Esta configuración básica consistió en la asignación de las IP, mascaras de subred y puertos de enlace a los dispositivos. Como se mencionó anteriormente, existen ciertos dispositivos a los cuales se les asigna esta información de manera automática gracias al protocolo DHCP, mientras que otros dispositivos necesitaban tener esta configuración de forma manual. 
+Esta configuración básica consistió en la asignación de las IP, mascaras de subred y puertos de enlace a los dispositivos. Como se mencionó anteriormente, existen ciertos dispositivos a los cuales se les asigna esta información de manera automática gracias al protocolo DHCP, mientras que otros dispositivos necesitaban tener esta configuración de forma manual.
+
+Para el correcto funcionamiento de la asignación de la información de direccionamiento por DHCP se tuvo que configurar un controlador. Para la configuración básica de este, fue necesario asignarle una información de direccionamiento preliminar en el apartado de "management". Es decir, una dirección IP y máscara de subred cualesquiera, con el fin de poder acceder a la configuración final del controlador ingresando a partir de una PC en el apartado de "web browser" y en el navegador utilizando HTTPS y la IP asignada y añadir la información para el "login".
+
+![Imagen 5](https://github.com/Sloac21/ProyectoFinalRedes/blob/a85589f31d9ef9a59c022fddb0ca2e6cdde64274/Controlador%20Basic%20Config%20Mangment.png)
+> Imagen 5 - Información direccionamiento preliminar.
+
+![Imagen 6](https://github.com/Sloac21/ProyectoFinalRedes/blob/a85589f31d9ef9a59c022fddb0ca2e6cdde64274/Login%20Controlador.png)
+> Imagen 6 - Ingreso por HTTPS.
 
 Para verificar que se asignó esta información de manera correcta a aquellos dispositivos configurados manualmente, se utilizó la tabla de subneteo y se ingresó a cada uno de los dispositivos en el apartado "config" y se verificó que fuera igual a la de la tabla de subneteo y se hizo una comparación.
 
-![Imagen 5](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/Servidor%20DNS%20Config%20Basica.png)
-> Imagen 5 - Verificación direccionamiento servidor DNS.
+![Imagen 7](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/Servidor%20DNS%20Config%20Basica.png)
+> Imagen 7 - Verificación direccionamiento servidor DNS.
 
-![Imagen 6](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/SW%20ISP%20Config%20Basica.png)
-> Imagen 6 - Verificación direccionamiento switch ISP.
+![Imagen 8](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/SW%20ISP%20Config%20Basica.png)
+> Imagen 8 - Verificación direccionamiento switch ISP.
 
-![Imagen 7](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/HomeGateaway%20Config%20Basica.png)
-> Imagen 7 - Verificación direccionamiento Home Gateway.
+![Imagen 9](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/HomeGateaway%20Config%20Basica.png)
+> Imagen 9 - Verificación direccionamiento Home Gateway.
 
 
 Posteriormente, se realizó el proceso de configuración básica de los Switches y Routers, que consiste en los siguientes pasos: asignar el nombre, las claves de la consola, vty y el modo privilegiado y el mensaje del día. En este caso, y en la configuración avanzada, se utilizó el comando "copy running-config startup-config" para guardar los cambios[2] siempre que se terminara una configuración.
