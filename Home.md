@@ -57,7 +57,7 @@ Finalmente, un proceso aun más simple se siguió para el espacio dado para la r
 
 #### Direccionamiento
 
-A partir del subneteo realizado y de tomar en cuenta la tabla de asignaciones VLANs brindada en el documento guia del proyecto[1] se contruyo una tabla de direccionamiento, la cual describe la informacion de direccionamiento de cada uno de los Host y Switches asignada manualmente, ademas de los dispositivos configurados de forma dinamica utilizando el protocolo DHCP. Cabe recalcar que a pesar de que ciertos dispositivos se les asigna su informacion dinamicamente utilizando dicho protocolo, y se indica en la tabla con la palabra "DHCP_Campus" o "DHCP_HomeGateaway", aun asi se ingresan datos como el default gateaway, mascara de subred y servidor DNS ya que a pesar de que esta informacion, como ya se dijo, se asigna dinamicamente los datos mencionados no varian a menos de que los dispositivos sean manualmente desconectados y cambiados de interfaz en los switches a los cuales se encuentran asignados (de esta forma cambiando a otra VLAN) y, consecuentemente, cambiando su informacion de mascara de subred y default gateaway. Esta tabla se ilustra en la Imagen 4.
+A partir del subneteo realizado y de tomar en cuenta la tabla de asignaciones VLANs brindada en el documento guía del proyecto[1] se construyó una tabla de direccionamiento, la cual describe la información de direccionamiento de cada uno de los Host y Switches asignada manualmente, además de los dispositivos configurados de forma dinámica utilizando el protocolo DHCP. Cabe recalcar que a pesar de que ciertos dispositivos se les asigna su información dinámicamente utilizando dicho protocolo, y se indica en la tabla con la palabra "DHCP_Campus" o "DHCP_HomeGateaway", aun así se ingresan datos como el default gateaway, mascara de subred y servidor DNS ya que a pesar de que esta información, como ya se dijo, se asigna dinámicamente los datos mencionados no varían a menos de que los dispositivos sean manualmente desconectados y cambiados de interfaz en los switches a los cuales se encuentran asignados (de esta forma cambiando a otra VLAN) y, consecuentemente, cambiando su información de mascara de subred y default gateaway. Esta tabla se ilustra en la Imagen 4.
 
 ![Image 4](https://github.com/Sloac21/ProyectoFinalRedes/blob/main/Tabla%20direccionamiento.png)
 > Imagen 4 - Tabla de Direccionamiento.
@@ -73,7 +73,7 @@ Para comenzar con la configuración básica de los dispositivos de la topología
 
 Esta configuración básica consistió en la asignación de las IP, mascaras de subred y puertos de enlace a los dispositivos. Como se mencionó anteriormente, existen ciertos dispositivos a los cuales se les asigna esta información de manera automática gracias al protocolo DHCP, mientras que otros dispositivos necesitaban tener esta configuración de forma manual.
 
-Para la conexion de la red inalambrica de los dispositivos inalambricos en la red "Campus" se tuvo que configurar un controlador que gestionara los access points. Para la configuración básica de este, fue necesario asignarle una información de direccionamiento preliminar en el apartado de "management". Es decir, una dirección IP y máscara de subred cualesquiera, con el fin de poder acceder a la configuración final del controlador ingresando a partir de una PC en el apartado de "web browser" y en el navegador utilizando HTTPS y la IP asignada y añadir la información para el "login".
+Para la conexión de la red de los dispositivos inalámbricos en la red "Campus" se tuvo que configurar un controlador que gestionara los access points. Para la configuración básica de este, fue necesario asignarle una información de direccionamiento preliminar en el apartado de "management". Es decir, una dirección IP y máscara de subred cualesquiera, con el fin de poder acceder a la configuración final del controlador ingresando a partir de una PC en el apartado de "web browser" y en el navegador utilizando HTTPS y la IP asignada y añadir la información para el "login".
 
 ![Imagen 5](https://github.com/Sloac21/ProyectoFinalRedes/blob/a85589f31d9ef9a59c022fddb0ca2e6cdde64274/Controlador%20Basic%20Config%20Mangment.png)
 > Imagen 5 - Información direccionamiento preliminar.
@@ -81,7 +81,7 @@ Para la conexion de la red inalambrica de los dispositivos inalambricos en la re
 ![Imagen 6](https://github.com/Sloac21/ProyectoFinalRedes/blob/a85589f31d9ef9a59c022fddb0ca2e6cdde64274/Login%20Controlador.png)
 > Imagen 6 - Ingreso por HTTPS.
 
-Para verificar que se asignó esta información de manera correcta a aquellos dispositivos configurados manualmente, se utilizó la tabla de subneteo y se ingresó a cada uno de los dispositivos en el apartado "config" y se verificó que fuera igual a la de la tabla de subneteo y se hizo una comparación.
+Para verificar que se asignó esta información de manera correcta a aquellos dispositivos configurados manualmente, se hizo uso de la tabla de subneteo para asignar la información correspondiente a cada uno es el apartado "config", para luego hacer una comparación y rectificar que dicha información fuera igual a la existente en la tabla de subneteo.
 
 ![Imagen 7](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/Servidor%20DNS%20Config%20Basica.png)
 > Imagen 7 - Verificación direccionamiento servidor DNS.
@@ -92,7 +92,7 @@ Para verificar que se asignó esta información de manera correcta a aquellos di
 ![Imagen 9](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/HomeGateaway%20Config%20Basica.png)
 > Imagen 9 - Verificación direccionamiento Home Gateway.
 
-Para verificar la correcta asignación de información de direccionamiento por DHCP, se verificó la correcta asignacion de la ip y mascara de subred del servidor DHCP y que se hubiera configurado de manera completa la información (IP, máscara de subred, Puerta de enlace) de aquellos dispositivo que de manera automatica dada este protocolo se configurara la informacion de direccionamiento de manera automatica.
+Para verificar que la información de direccionamiento por DHCP estuviera asignada de manera correcta, el grupo de trabajo así mismo revisó la asignación de IP y máscara de subred del servidor DHCP y que se hubiera configurado de manera completa la información (IP, máscara de subred, puerta de enlace) de aquellos dispositivos que contaban con las asignación mediante dicho protocolo.
 
 ![Imagen 10](https://github.com/Sloac21/ProyectoFinalRedes/blob/2a121e0af6cf3e7972f2dcd290bcd1f94bedbca1/Config%20Basica%20Servidor%20DHCP.png)
 ![Imagen](https://github.com/Sloac21/ProyectoFinalRedes/blob/2a121e0af6cf3e7972f2dcd290bcd1f94bedbca1/Config%20Basica%20Servidor%20DHCP%202.png)
@@ -103,39 +103,39 @@ Para verificar la correcta asignación de información de direccionamiento por D
 
 ### 3.2 Configuración avanzada y creación de VLANs.
 
-#### 3.2.1 Configuración avanzada (Wirless) controlador y access point
+#### 3.2.1 Configuración avanzada (Wireless) controlador y access point
 
-Para la configuración avanzada del controlador, una vez ingresada la información del login y hecho el login en la plataforma, se abrirá la herramienta para la configuración avanzada del controlador.
+Para la configuración avanzada del controlador, una vez ingresada la información del login y hecho este en la plataforma, se abrirá la herramienta para la configuración avanzada del controlador.
 
 ![Imagen 12](https://github.com/Sloac21/ProyectoFinalRedes/blob/1f8ae4bbff07692ff7b3dd5e2e7cec5ddcf4df79/Configuracion%20Controlador.png)
 > Imagen 12 - Configuración avanzada controlador.
 
 Estando ya en esta herramienta, se deben realizar diferentes pasos para el correcto funcionamiento del controlador, siendo el primero la creación de una instancia preliminar de cada una de las Vlans con su respectivo numero utilizadas en la red "campus". A su vez, configurar que todas estén asignadas al puerto 1. Es decir, a la conexión entre el switch 3 y el controlador. El segundo paso es asignar el nombre de la red, entrar al apartado de seguridad y configurar la información de seguridad necesaria para el controlador. Realizado este paso, se debe seleccionar la instancia creada anteriormente.
 
-Una vez finalizada la configuracion avanzada del controlador para el correcto funcionamiento del access point se debe de asignar la IP del controlador en el mismo con el fin de interconectar estos dos dispositivos y se pueden conectar de manera inalambriaca a la red los dispositivos.
+Una vez finalizada la configuración avanzada del controlador para el correcto funcionamiento del access point se debe de asignar la IP del controlador en el mismo con el fin de interconectar estos dos dispositivos y se pueden conectar de manera inalámbrica a la red los dispositivos.
 
 ![Imagen 12](https://github.com/Sloac21/ProyectoFinalRedes/blob/f4a2b045a0d8bcf03a9923497c8129eba1e30db6/Acces%20Point%20Conecciones.png)
-> Imagen 12 - Acces Point Conecciones.
+> Imagen 12 - Access Point Conexiones.
 
 
 #### 3.2.2 Configuración avanzada DHCP
 
-Una vez realizada la configuracion basica del servidor DHCP se deve de acceder al apartado de services del mismo y acticvar los servicios de DHCP en el puero deseado. Al realizar esta activacion se devera de añadir cada una de las Vlans de la red Campues en este apartado. Cada una de ellas devera ser agregada con la siguiente informacion: puerta de enlace,DNS server, primera Ip, mascara de sub red y numero de usuarios. Una vez asiganada esta infromacion de direccionamiento se devera agregar cada una de las Vlans con el mismos proceso hasta completar las 4 nesesarias (VLAN: 20, 35, 40 y 55).
+Una vez realizada la configuración básica del servidor DHCP se debe de acceder al apartado de "services" del mismo y activar los servicios de DHCP en el puerto deseado. Al realizar esta activación se deberá de añadir cada una de las Vlans de la red "Campus" en este apartado. Cada una de ellas deberá ser agregada con la siguiente información: puerta de enlace, DNS server, primera IP, mascara de sub red y numero de usuarios. Una vez asignada esta información de direccionamiento se deberá agregar cada una de las Vlans con el mismos proceso hasta completar las 4 necesarias (VLAN: 20, 35, 40 y 55).
 
 ![Imagen 13](https://github.com/Sloac21/ProyectoFinalRedes/blob/ac19406f80b219796f8f64468fe5028ac0fea518/Asignacion%20Vlans%20servidor%20DHCP.png)
-> Imagen 13 -Creacion y asignacion de Vlans Servidor DHCP.
+> Imagen 13 -Creación y asignación de Vlans Servidor DHCP.
 
-#### 3.2.3 Configuracion Avanzada Lan servidores
+#### 3.2.3 Configuración Avanzada Lan servidores
 
-Una vez realizada la configuracion basica de los servidores DNS y WEB se puede dar paso a la configuracion avanzada. EL primer paso es entrar al apartado se servicios del servidor WEB y activar el apartado HTTP(puerto 80) y desactivar el apartado HTTPS. Una vez hecha esta activacion se devera subir los archivos Html, css y imagenes utilizadas para la pagina WEB hecha.
+Una vez realizada la configuración básica de los servidores DNS y WEB se puede dar paso a la configuración avanzada. EL primer paso es entrar al apartado se servicios del servidor WEB y activar el apartado HTTP (puerto 80) y desactivar el apartado HTTPS. Una vez hecha esta activación se deberá subir los archivos HTML, CSS y imágenes utilizadas para la pagina WEB hecha.
 
 ![Imagen 14](https://github.com/Sloac21/ProyectoFinalRedes/blob/1e2e45a77ed42ced79435e156b0a32c8a575f97d/Config%20Avanzada%20Servidor%20WEB.png)
-> Imagen 14 -Configuracion Servidor WEB.
+> Imagen 14 -Configuración Servidor WEB.
 
-Finalizada la configuración del servidor WEB se debe de cofigurar el sevidor de DNS. Esta confuguración consiste en ingresar al apartado de servicios del servidor y entrar a DNS. Estando en este apartado se asignara el nombre del dominio, en este caso sera mcs.net(iniciales del grupo de trabajo), al igual que la IP del servidor WEB.
+Finalizada la configuración del servidor WEB se debe de configurar el servidor de DNS. Esta configuración consiste en ingresar al apartado de servicios del servidor y entrar a DNS. Estando en este apartado se asignara el nombre del dominio, en este caso será mcs.net (iniciales del grupo de trabajo), al igual que la IP del servidor WEB.
 
 ![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/3eff7a1b841dd1edf986f7f64d08dce28b81fb5f/Config%20Avanzada%20Servidor%20DNS.png)
-> Imagen 15 -Configuracion Servidor DNS.
+> Imagen 15 -Configuración Servidor DNS.
 
 
 ### 3.4 Verificación General 
