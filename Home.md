@@ -148,11 +148,11 @@ Finalizada la configuración del servidor WEB se debe de configurar el servidor 
 ![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/3eff7a1b841dd1edf986f7f64d08dce28b81fb5f/Config%20Avanzada%20Servidor%20DNS.png)
 > Imagen 15 -Configuración Servidor DNS.
 
-#### 3.2.4 Configuracion Avanzada Mi Casa Inteligente (Iot)
+#### 3.2.4 Configuración Avanzada Mi Casa Inteligente (Iot)
 
 ##### 3.2.4.1 Homegateaway
 
-Para la configuracion avanzada de Mi casa Inteligente y que funcionaran los dispositivos Iot se tuvo que realizar varios pasos para su correcto funcionamiento. El primer paso siendo la configuracion del HomeGateaway, el cual es el dispositivo central y mas importante para el correcto funcionamiento. Dado que es al cual se le concectaran de manera inalambrica los dipositivos Iot y host,al igual, que el dipositivo que les dara salida al cloud(internet) a dichos elementos. Es por esta razon que el Homegateaway se le configuraron dos informaciones de direccionamiento una para la comunicacion con el internet y la otra para la comunicacion entre la misma LAN en el apartado de config respectivo.
+Para la configuración avanzada de Mi casa Inteligente y que funcionaran los dispositivos Iot se tuvo que realizar varios pasos para su correcto funcionamiento. El primer paso consistía en la configuración del HomeGateaway, el cual es el dispositivo central y más importante para la funcionalidad. Dado que es al cual se le conectarán de manera inalámbrica los dispositivos Iot y host, al igual, que el dispositivo que les dará salida al cloud (internet) a dichos elementos. Es por esta razón que el Homegateaway se le configuraron dos informaciones de direccionamiento una para la comunicación con el internet y la otra para la comunicación entre la misma LAN en el apartado de "config" respectivo.
 
 ![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20LAN.png)
 > Imagen 15 -Configuración LAN Homegateaway.
@@ -160,57 +160,57 @@ Para la configuracion avanzada de Mi casa Inteligente y que funcionaran los disp
 ![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20Internet.png)
 > Imagen 15 -Configuración Internet Homegateway.
 
-Al finalizar esta concexion se hace pertinente configurar en el apartado de config-->Wireless el SSID el alcance del Homegateaway y el modo de autenticacion(contraseña utilizada para ingresar el dipositivo). En este caso se decidio utilizar una cobertura de 500 metros y una autenticacion de WPA2-PSK siendo la contraseña "cisco123"
+Al finalizar esta conexión se hace pertinente configurar en el apartado de config-->Wireless el SSID, el alcance del Homegateaway y el modo de autenticación (contraseña utilizada para ingresar el dispositivo). En este caso se decidió utilizar una cobertura de 500 metros y una autenticación de WPA2-PSK siendo la contraseña "cisco123"
 
 ![Imagen 16](https://github.com/Sloac21/ProyectoFinalRedes/blob/e831b29f277c158068d781169c4482213ebd1c7e/Config%20Avanzada%20HG%20wireless.png)
 > Imagen 16 -Configuración Wireless.
 
-Para finalizar, es pertinente mencionar que se deve de utilizar un dispositivo(cable modem) para que sea posible la concexion entre el homegateaway y el cloud(internet). Este dispositivo se podria decir que es intermediario, ya que no se le deve de configurar ninguna informacion pero es nesesario para el funcionamiento de la red en packet tracer.
+Para finalizar, es pertinente mencionar que se debe utilizar un dispositivo (cable modem) para que sea posible la conexión entre el homegateaway y el cloud (internet). Este dispositivo se podría decir que es intermediario, ya que no se le debe de configurar ninguna información pero aun así es necesario para el funcionamiento de la red en packet tracer.
 
 ##### 3.2.4.2 Dispositivos IoT.
 
-Una vez realizada la conexion del Home gateaway es pertinente que el siguinte paso a seguir sea la configuracion de los dispositivos IoT. Esta configuracion consiste en entrar al apartado de config de cada uno de ellos y configurar en wirless la siguinte informacion. El SSID en cada uno de los dipositivos deve de considir con el SSID configurado en el home gateaway, en segundo lugar se devera seleccionar la autenticacion WPA2-PSk y ingresar la contraseña establecida en el home gatewaway (cisco123). Para finalizar en el apartado de config de cada uno de los dispositivos se devera de escoger en el apartado IoT server el apartado Home Gateaway. Este proceso se devera de realizar en todos los dispositivos IoT en la LAN Mi Casa Inteligente.
+Una vez realizada la conexión del Home gateaway es pertinente que el siguiente paso a seguir sea la configuración de los dispositivos IoT. Dicha configuración consiste en entrar al apartado de "config" de cada uno de ellos y configurar en el apartado "wireless" la siguiente información. El SSID en cada uno de los dispositivos debe de coincidir con el SSID configurado en el home gateaway, en segundo lugar se deberá seleccionar la autenticación WPA2-PSk e ingresar la contraseña establecida en el home gatewaway (cisco123). Para finalizar en el apartado de "config" de cada uno de los dispositivos se deberá de escoger en el apartado IoT server el apartado Home Gateaway. Este proceso se deberá de realizar en todos los dispositivos IoT en la LAN Mi Casa Inteligente.
 
 ![Imagen 17](https://github.com/Sloac21/ProyectoFinalRedes/blob/1b5ffb371c8b22d0ff9e4428835dc15fed6bfad1/Config%20Avanzada%20IoT%20device%20Server.png)
-> Imagen 17 -Ejemplo configuracion Iot server.
+> Imagen 17 -Ejemplo configuración Iot server.
 
 ![Imagen 18](https://github.com/Sloac21/ProyectoFinalRedes/blob/1b5ffb371c8b22d0ff9e4428835dc15fed6bfad1/Config%20Avanzada%20IoT%20wireless.png)
-> Imagen 18 -Ejemplo configuracion IoT wireless.
+> Imagen 18 -Ejemplo configuración IoT wireless.
 
-###### 3.2.4.3 Configuracion Host
+###### 3.2.4.3 Configuración Host
 
-Para la configuracion de los host se devera de configurar de manera muy similar a los dispositivos IoT ya que se devera de ingresar a cada uno de ellos y en el apartado de config--> Wireless configurar el SSID para que consida con el del Home Gateaway,al igual, que la autenticacion WPA2-PSk y la contraseña "cisco123". El host pc se devera de concenctar por medio de un cable fast ethernet al Home Gateaway y en la configuracion del mismo se devera de comprobar que su puerta de enlace sea la del Home Gateaway.
+Para la configuración de los host se deberá de configurar de manera muy similar a los dispositivos IoT ya que es necesario ingresar a cada uno de ellos y en el apartado de config--> Wireless configurar el SSID para que coincida con el del Home Gateaway, al igual que la autenticación WPA2-PSk y la contraseña "cisco123". El host pc se deberá de conectar por medio de un cable fast ethernet al Home Gateaway y en la configuración del mismo se deberá hacer la comprobación de que que su puerta de enlace sea la del Home Gateaway.
 
 ![Imagen 18](https://github.com/Sloac21/ProyectoFinalRedes/blob/f925e98d383dce05bef76ac3cfeeb46d856060e4/Config%20Avanzada%20Laptop.png)
-> Imagen 18 -Ejemplo configuracion Host.
+> Imagen 18 -Ejemplo configuración Host.
 
-#### 3.2.5 Configuracion Avanzada Cloud
+#### 3.2.5 Configuración Avanzada Cloud
 
-Para la configuracion del Cloud el cual actua como la representacion del internet. Se le devia de hacer una pequeña configuracion, entrando a config en el apartado de connections y entrar a cable. Una vez ingreseado se tuvo que agregar de manera manual la conexion por cable y los puertos para su correcto funcionamiento.
+Para la configuración del Cloud el cual actúa como la representación del internet. Se le Devia de hacer una pequeña configuración, entrando a "config" en el apartado de "connections" y entrar a cable. Una vez ingresado se tuvo que agregar de manera manual la conexión por cable y los puertos para su correcto funcionamiento.
 
 ![Imagen 19](https://github.com/Sloac21/ProyectoFinalRedes/blob/f925e98d383dce05bef76ac3cfeeb46d856060e4/Config%20Avanzada%20Laptop.png)
-> Imagen 19 -Ejemplo configuracion Cloud.
+> Imagen 19 -Ejemplo configuración Cloud.
 
-#### 3.2.6 Configuracion Avanzada Per VLAN Rapid Spanning Tree y RIPv2
+#### 3.2.6 Configuración Avanzada Per VLAN Rapid Spanning Tree y RIPv2
 
 ##### 3.2.6.1 Per Vlan Rapid Spanning Tree
 
 ##### 3.2.6.2 RIPv2
 
-Para configurar los router para que soportaran el enrutamiento RIPV2 se tuvo que realizar los siguientes pasos. El primero siendo ingresar al router e ingresar al command line interface donde por medio del comando show ip route se nos desplegara las redes que estan conectadas directamente al router; estas se pueden identificar con el identificador "C". Una vez identificadas estas redes utilizando los siguientes comandos podremos activar el RIPV2.
+Para configurar los router para que soportaran el enrutamiento RIPV2 se tuvo que realizar los siguientes pasos. El primero siendo ingresar al router e ingresar al command line interface donde por medio del comando show ip route se nos desplegara las redes que están conectadas directamente al router; estas se pueden identificar con el identificador "C". Una vez identificadas estas redes utilizando los siguientes comandos podremos activar el RIPV2.
 
 Router rip
 
 version 2
 
-network: y se podra la direcciones de las redes que aparescan con el identicador "C"
+network: y se podrá la direcciones de las redes que aparezcan con el identificador "C"
 
-Este proceso de devera realizar en cada unos de los router que requieran soportar este enrutamiento, añadiendo las redes que aparzcan como se menciono anteriormente con "C" y utilizando los comandos mencionados.
+Este proceso de deberá realizar en cada unos de los router que requieran soportar este enrutamiento, añadiendo las redes que aparezcan como se mencionó anteriormente con "C" y utilizando los comandos mencionados.
 
 ![Imagen 20](https://github.com/Sloac21/ProyectoFinalRedes/blob/807aa16d53a9e1e577983ec4c55fc3580929b8f5/Config%20Avanzada%20Ip%20Route.png)
-> Imagen 20 -Ejemplo configuracion RIPV2 en un Router.
+> Imagen 20 -Ejemplo configuración RIPV2 en un Router.
 
-En este caso del ejemplo(Imagen20), el paso a paso a seguir seria: show ip route, observar las redes concenctadas con el identificador "C" y prceder a utilizar los comandos: Router rip, version 2, network 11.130.3.0, network... hasta haber completado todas las redes requeridas. Una vez realizdo este proceso en los routers estos se encargaran de intercambiar informacion entre ellos sobres las redes disponibles en cada uno de ellos.
+En este caso del ejemplo (Imagen20), el paso a paso a seguir seria: show ip route, observar las redes conectadas con el identificador "C" y proceder a utilizar los comandos: Router rip, version 2, network 11.130.3.0, network... hasta haber completado todas las redes requeridas. Una vez realizado este proceso en los routers estos se encargaran de intercambiar información entre ellos sobres las redes disponibles en cada uno de ellos.
 
 ### 3.4 Verificación General 
 
