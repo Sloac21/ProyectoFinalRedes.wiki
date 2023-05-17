@@ -121,8 +121,8 @@ Una vez realizada la configuracion basica de los servidores DNS y WEB se puede d
 
 Finalizada la configuración del servidor WEB se debe de cofigurar el sevidor de DNS. Esta confuguración consiste en ingresar al apartado de servicios del servidor y entrar a DNS. Estando en este apartado se asignara el nombre del dominio, en este caso sera mcs.net(iniciales del grupo de trabajo), al igual que la IP del servidor WEB.
 
-![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/1e2e45a77ed42ced79435e156b0a32c8a575f97d/Config%20Avanzada%20Servidor%20WEB.png)
-> Imagen 15 -Configuracion Servidor WEB.
+![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/3eff7a1b841dd1edf986f7f64d08dce28b81fb5f/Config%20Avanzada%20Servidor%20DNS.png)
+> Imagen 15 -Configuracion Servidor DNS.
 
 
 ### 3.4 Verificación General 
