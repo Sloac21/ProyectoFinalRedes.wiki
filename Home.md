@@ -150,13 +150,34 @@ Finalizada la configuración del servidor WEB se debe de configurar el servidor 
 
 #### 3.2.4 Configuracion Avanzada Mi Casa Inteligente (Iot)
 
-Para la configuracion avanzada de Mi casa Inteligente y que funcionaran los dispositivos Iot se tuvo que realizar varios pasos para su correcto funcionamiento. El primer paso siendo la configuracion del HomeGateaway, el cual es el dispositivo central y mas importante para el correcto funcionamiento. Dado que es al cual se le concectaran de manera inalambrica los dipositivos Iot y host,al igual, que el dipositivo que les dara salida al cloud(internet) a dichos elementos. Es por esta razon que el Homegateaway se le configuraron dos informaciones de direccionamiento una para la comunicacion con el internet y la otra para la comunicacion entre la misma LAN.
+##### 3.2.4.1 Homegateaway
 
-![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/3eff7a1b841dd1edf986f7f64d08dce28b81fb5f/Config%20Avanzada%20Servidor%20DNS.png)
+Para la configuracion avanzada de Mi casa Inteligente y que funcionaran los dispositivos Iot se tuvo que realizar varios pasos para su correcto funcionamiento. El primer paso siendo la configuracion del HomeGateaway, el cual es el dispositivo central y mas importante para el correcto funcionamiento. Dado que es al cual se le concectaran de manera inalambrica los dipositivos Iot y host,al igual, que el dipositivo que les dara salida al cloud(internet) a dichos elementos. Es por esta razon que el Homegateaway se le configuraron dos informaciones de direccionamiento una para la comunicacion con el internet y la otra para la comunicacion entre la misma LAN en el apartado de config respectivo.
+
+![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20LAN.png)
 > Imagen 15 -Configuración LAN Homegateaway.
 
-![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/3eff7a1b841dd1edf986f7f64d08dce28b81fb5f/Config%20Avanzada%20Servidor%20DNS.png)
+![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20Internet.png)
 > Imagen 15 -Configuración Internet Homegateway.
+
+Al finalizar esta concexion se hace pertinente configurar en el apartado de config-->Wireless el SSID el alcance del Homegateaway y el modo de autenticacion(contraseña utilizada para ingresar el dipositivo). En este caso se decidio utilizar una cobertura de 500 metros y una autenticacion de WPA2-PSK siendo la contraseña "cisco123"
+
+![Imagen 16](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20Internet.png)
+> Imagen 16 -Configuración Wireless.
+
+Para finalizar, es pertinente mencionar que se deve de utilizar un dispositivo(cable modem) para que sea posible la concexion entre el homegateaway y el cloud(internet). Este dispositivo se podria decir que es intermediario, ya que no se le deve de configurar ninguna informacion pero es nesesario para el funcionamiento de la red en packet tracer.
+
+##### 3.2.4.1 Dispositivos IoT.
+
+Una vez realizada la conexion del Home gateaway es pertinente que el siguinte paso a seguir sea la configuracion de los dispositivos IoT. Esta configuracion consiste en entrar al apartado de config de cada uno de ellos y configurar en wirless la siguinte informacion. El SSID en cada uno de los dipositivos deve de considir con el SSID configurado en el home gateaway, en segundo lugar se devera seleccionar la autenticacion WPA2-PSk y ingresar la contraseña establecida en el home gatewaway (cisco123). Para finalizar en el apartado de config de cada uno de los dispositivos se devera de escoger en el apartado IoT server el apartado Home Gateaway. Este proceso se devera de realizar en todos los dispositivos IoT en la LAN Mi Casa Inteligente.
+
+![Imagen 17](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20Internet.png)
+> Imagen 17 -Ejemplo configuracion Iot server.
+
+![Imagen 18](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20Internet.png)
+> Imagen 18 -Ejemplo configuracion IoT wireless.
+
+
 
 
 ### 3.4 Verificación General 
