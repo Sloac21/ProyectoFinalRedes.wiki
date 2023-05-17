@@ -203,7 +203,7 @@ Router rip
 
 version 2
 
-network y se podra la direcciones de las redes que aparescan con el identicador C
+network: y se podra la direcciones de las redes que aparescan con el identicador C
 
 Este proceso de devera realizar en cada unos de los router que requieran soportar este enrutamiento, añadiendo las redes que aparzcan como se menciono anteriormente con C y utilizando los comandos mencionados.
 
