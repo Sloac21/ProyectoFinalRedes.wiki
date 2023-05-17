@@ -101,7 +101,7 @@ Estando ya en esta herramienta, se deben realizar diferentes pasos para el corre
 
 Una vez finalizada la configuracion avanzada del controlador para el correcto funcionamiento del access point se debe de asignar la IP del controlador en el mismo con el fin de interconectar estos dos dispositivos y se pueden conectar de manera inalambriaca a la red los dispositivos.
 
-![Imagen 12](https://github.com/Sloac21/ProyectoFinalRedes/blob/1f8ae4bbff07692ff7b3dd5e2e7cec5ddcf4df79/Configuracion%20Controlador.png)
+![Imagen 12](https://github.com/Sloac21/ProyectoFinalRedes/blob/f4a2b045a0d8bcf03a9923497c8129eba1e30db6/Acces%20Point%20Conecciones.png)
 > Imagen 12 - Acces Point Conecciones.
 
 
