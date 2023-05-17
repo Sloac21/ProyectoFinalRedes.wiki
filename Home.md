@@ -116,7 +116,13 @@ Una vez realizada la configuracion basica del servidor DHCP se deve de acceder a
 
 Una vez realizada la configuracion basica de los servidores DNS y WEB se puede dar paso a la configuracion avanzada. EL primer paso es entrar al apartado se servicios del servidor WEB y activar el apartado HTTP(puerto 80) y desactivar el apartado HTTPS. Una vez hecha esta activacion se devera subir los archivos Html, css y imagenes utilizadas para la pagina WEB hecha.
 
+![Imagen 14](https://github.com/Sloac21/ProyectoFinalRedes/blob/1e2e45a77ed42ced79435e156b0a32c8a575f97d/Config%20Avanzada%20Servidor%20WEB.png)
+> Imagen 14 -Configuracion Servidor WEB.
 
+Finalizada la configuración del servidor WEB se debe de cofigurar el sevidor de DNS. Esta confuguración consiste en ingresar al apartado de servicios del servidor y entrar a DNS. Estando en este apartado se asignara el nombre del dominio, en este caso sera mcs.net(iniciales del grupo de trabajo), al igual que la IP del servidor WEB.
+
+![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/1e2e45a77ed42ced79435e156b0a32c8a575f97d/Config%20Avanzada%20Servidor%20WEB.png)
+> Imagen 15 -Configuracion Servidor WEB.
 
 
 ### 3.4 Verificación General 
