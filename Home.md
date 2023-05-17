@@ -60,7 +60,7 @@ Para comenzar con la configuración básica de los dispositivos de la topología
 
 Esta configuración básica consistió en la asignación de las IP, mascaras de subred y puertos de enlace a los dispositivos. Como se mencionó anteriormente, existen ciertos dispositivos a los cuales se les asigna esta información de manera automática gracias al protocolo DHCP, mientras que otros dispositivos necesitaban tener esta configuración de forma manual.
 
-Para el correcto funcionamiento de la asignación de la información de direccionamiento por DHCP se tuvo que configurar un controlador. Para la configuración básica de este, fue necesario asignarle una información de direccionamiento preliminar en el apartado de "management". Es decir, una dirección IP y máscara de subred cualesquiera, con el fin de poder acceder a la configuración final del controlador ingresando a partir de una PC en el apartado de "web browser" y en el navegador utilizando HTTPS y la IP asignada y añadir la información para el "login".
+Para la conexion de la red inalambrica de los dispositivos inalambricos en la red "Campus" se tuvo que configurar un controlador que gestionara los access points. Para la configuración básica de este, fue necesario asignarle una información de direccionamiento preliminar en el apartado de "management". Es decir, una dirección IP y máscara de subred cualesquiera, con el fin de poder acceder a la configuración final del controlador ingresando a partir de una PC en el apartado de "web browser" y en el navegador utilizando HTTPS y la IP asignada y añadir la información para el "login".
 
 ![Imagen 5](https://github.com/Sloac21/ProyectoFinalRedes/blob/a85589f31d9ef9a59c022fddb0ca2e6cdde64274/Controlador%20Basic%20Config%20Mangment.png)
 > Imagen 5 - Información direccionamiento preliminar.
@@ -79,14 +79,17 @@ Para verificar que se asignó esta información de manera correcta a aquellos di
 ![Imagen 9](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/HomeGateaway%20Config%20Basica.png)
 > Imagen 9 - Verificación direccionamiento Home Gateway.
 
-Para verificar la correcta asignación de información de direccionamiento por DHCP, se verificó que se hubiera configurado de manera completa la información (IP, máscara de subred, Puerta de enlace).
+Para verificar la correcta asignación de información de direccionamiento por DHCP, se verificó la correcta asignacion de la ip y mascara de subred del servidor DHCP y que se hubiera configurado de manera completa la información (IP, máscara de subred, Puerta de enlace) de aquellos dispositivo que de manera automatica dada este protocolo se configurara la informacion de direccionamiento de manera automatica.
+
+![Imagen 10](https://github.com/Sloac21/ProyectoFinalRedes/blob/810e1794c1f5bf227944d2473f8590b03445ee66/Config%20Basica%20PC2.png)
+> Imagen 10 - Asignacion IP mascara de subred y puerta de enlace.
 
 ![Imagen 10](https://github.com/Sloac21/ProyectoFinalRedes/blob/810e1794c1f5bf227944d2473f8590b03445ee66/Config%20Basica%20PC2.png)
 > Imagen 10 - Verificación DHCP. 
 
 ### 3.2 Configuración avanzada y creación de VLANs.
 
-#### 3.2.1 Configuración avanzada controlador
+#### 3.2.1 Configuración avanzada (Wirless) controlador y access point
 
 Para la configuración avanzada del controlador, una vez ingresada la información del login y hecho el login en la plataforma, se abrirá la herramienta para la configuración avanzada del controlador.
 
@@ -95,7 +98,8 @@ Para la configuración avanzada del controlador, una vez ingresada la informaci�
 
 Estando ya en esta herramienta, se deben realizar diferentes pasos para el correcto funcionamiento del controlador, siendo el primero la creación de una instancia preliminar de cada una de las Vlans con su respectivo numero utilizadas en la red "campus". A su vez, configurar que todas estén asignadas al puerto 1. Es decir, a la conexión entre el switch 3 y el controlador. El segundo paso es asignar el nombre de la red, entrar al apartado de seguridad y configurar la información de seguridad necesaria para el controlador. Realizado este paso, se debe seleccionar la instancia creada anteriormente.
 
-#### 3.2.2 Configuración avanzada access point
+
+#### 3.2.2 Configuración avanzada
 
 Para lograr la configuración avanzada se utilizó una serie de pasos indicados en la lectura recomendada Switch Config[2]. En esencia, consistía en la configuración de los puertos asignados de modo de acceso o mayormente conocidos como el modo troncal a cada puerto; todo esto a partir de la distribución indicada en la tabla de asignaciones de VLAN[1]. Por medio de los comandos "switchport mode access", "switchport mode trunck". 
 
