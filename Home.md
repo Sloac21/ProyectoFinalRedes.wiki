@@ -73,6 +73,10 @@ Para comenzar con la configuración básica de los dispositivos de la topología
 
 Esta configuración básica consistió en la asignación de las IP, mascaras de subred y puertos de enlace a los dispositivos. Como se mencionó anteriormente, existen ciertos dispositivos a los cuales se les asigna esta información de manera automática gracias al protocolo DHCP, mientras que otros dispositivos necesitaban tener esta configuración de forma manual.
 
+#### 3.1.1 Configuración básica switches y routers
+
+#### 3.1.2 Configuración básica controlador
+
 Para la conexión de la red de los dispositivos inalámbricos en la red "Campus" se tuvo que configurar un controlador que gestionara los access points. Para la configuración básica de este, fue necesario asignarle una información de direccionamiento preliminar en el apartado de "management". Es decir, una dirección IP y máscara de subred cualesquiera, con el fin de poder acceder a la configuración final del controlador ingresando a partir de una PC en el apartado de "web browser" y en el navegador utilizando HTTPS y la IP asignada y añadir la información para el "login".
 
 ![Imagen 5](https://github.com/Sloac21/ProyectoFinalRedes/blob/a85589f31d9ef9a59c022fddb0ca2e6cdde64274/Controlador%20Basic%20Config%20Mangment.png)
@@ -80,6 +84,13 @@ Para la conexión de la red de los dispositivos inalámbricos en la red "Campus"
 
 ![Imagen 6](https://github.com/Sloac21/ProyectoFinalRedes/blob/a85589f31d9ef9a59c022fddb0ca2e6cdde64274/Login%20Controlador.png)
 > Imagen 6 - Ingreso por HTTPS.
+
+#### 3.1.3 Configuración access points
+
+#### 3.1.4 Configuración hosts
+
+#### 3.1.5 Configuración servidores
+
 
 Para verificar que se asignó esta información de manera correcta a aquellos dispositivos configurados manualmente, se hizo uso de la tabla de subneteo para asignar la información correspondiente a cada uno es el apartado "config", para luego hacer una comparación y rectificar que dicha información fuera igual a la existente en la tabla de subneteo.
 
