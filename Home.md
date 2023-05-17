@@ -181,11 +181,20 @@ Una vez realizada la conexion del Home gateaway es pertinente que el siguinte pa
 
 Para la configuracion de los host se devera de configurar de manera muy similar a los dispositivos IoT ya que se devera de ingresar a cada uno de ellos y en el apartado de config--> Wireless configurar el SSID para que consida con el del Home Gateaway,al igual, que la autenticacion WPA2-PSk y la contraseña "cisco123". El host pc se devera de concenctar por medio de un cable fast ethernet al Home Gateaway y en la configuracion del mismo se devera de comprobar que su puerta de enlace sea la del Home Gateaway.
 
-![Imagen 18](https://github.com/Sloac21/ProyectoFinalRedes/blob/1b5ffb371c8b22d0ff9e4428835dc15fed6bfad1/Config%20Avanzada%20IoT%20wireless.png)
+![Imagen 18](https://github.com/Sloac21/ProyectoFinalRedes/blob/f925e98d383dce05bef76ac3cfeeb46d856060e4/Config%20Avanzada%20Laptop.png)
 > Imagen 18 -Ejemplo configuracion Host.
 
+#### Configuracion Avanzada Cloud
+
+Para la configuracion del Cloud el cual actua como la representacion del internet. Se le devia de hacer una pequeña configuracion, entrando a config en el apartado de connections y entrar a cable. Una vez ingreseado se tuvo que agregar de manera manual la conexion por cable y los puertos para su correcto funcionamiento.
+
+![Imagen 19](https://github.com/Sloac21/ProyectoFinalRedes/blob/f925e98d383dce05bef76ac3cfeeb46d856060e4/Config%20Avanzada%20Laptop.png)
+> Imagen 19 -Ejemplo configuracion Host.
 
 
+
+
+#### Configuracion Avanzada Per VLAN Rapid Spanning Tree y RIPv2
 
 ### 3.4 Verificación General 
 
