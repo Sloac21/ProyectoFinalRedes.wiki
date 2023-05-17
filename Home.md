@@ -82,7 +82,7 @@ Para verificar que se asignó esta información de manera correcta a aquellos di
 Para verificar la correcta asignación de información de direccionamiento por DHCP, se verificó la correcta asignacion de la ip y mascara de subred del servidor DHCP y que se hubiera configurado de manera completa la información (IP, máscara de subred, Puerta de enlace) de aquellos dispositivo que de manera automatica dada este protocolo se configurara la informacion de direccionamiento de manera automatica.
 
 ![Imagen 10](https://github.com/Sloac21/ProyectoFinalRedes/blob/2a121e0af6cf3e7972f2dcd290bcd1f94bedbca1/Config%20Basica%20Servidor%20DHCP.png)
-![Imagen](https://github.com/Sloac21/ProyectoFinalRedes/blob/2a121e0af6cf3e7972f2dcd290bcd1f94bedbca1/Config%20Basica%20Servidor%20DHCP.png)
+![Imagen](https://github.com/Sloac21/ProyectoFinalRedes/blob/2a121e0af6cf3e7972f2dcd290bcd1f94bedbca1/Config%20Basica%20Servidor%20DHCP%202.png)
 > Imagen 10 - Asignacion IP mascara de subred y puerta de enlace.
 
 ![Imagen 10](https://github.com/Sloac21/ProyectoFinalRedes/blob/810e1794c1f5bf227944d2473f8590b03445ee66/Config%20Basica%20PC2.png)
