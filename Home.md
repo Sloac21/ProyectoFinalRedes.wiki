@@ -62,10 +62,14 @@ Esta configuración básica consistió en la asignación de las IP, mascaras de 
 
 Para verificar que se asignó esta información de manera correcta a aquellos dispositivos configurados manualmente, se utilizó la tabla de subneteo y se ingresó a cada uno de los dispositivos en el apartado "config" y se verificó que fuera igual a la de la tabla de subneteo y se hizo una comparación.
 
-Los primeros pasos para configuración básica de los dispositivos comienza por la asignación de las Direcciones IP, las Máscaras de subred y las puertas de enlace a los distintos Pc's siguiendo la tabla de direccionamiento [4]. Además, se realizó su debida verificación utilizando el comando "ipconfig /all" y comparando la asignación realizada con los valores en la tabla[1].
+![Imagen 5](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/Servidor%20DNS%20Config%20Basica.png)
+> Imagen 5 - Verificación direccionamiento servidor DNS.
 
-![Imagen 4](https://github.com/Sloac21/WikiLab3/blob/919be6dbe48878ac230bca0f3b135a70f6d57b50/Imagen%204%20Redes.png)
-> Imagen 4 - Verificación direccionamiento PC1.
+![Imagen 6](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/SW%20ISP%20Config%20Basica.png)
+> Imagen 6 - Verificación direccionamiento switch ISP.
+
+![Imagen 7](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/HomeGateaway%20Config%20Basica.png)
+> Imagen 7 - Verificación direccionamiento Home Gateway.
 
 
 Posteriormente, se realizó el proceso de configuración básica de los Switches y Routers, que consiste en los siguientes pasos: asignar el nombre, las claves de la consola, vty y el modo privilegiado y el mensaje del día. En este caso, y en la configuración avanzada, se utilizó el comando "copy running-config startup-config" para guardar los cambios[2] siempre que se terminara una configuración.
