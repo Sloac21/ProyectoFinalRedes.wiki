@@ -79,8 +79,10 @@ Para verificar que se asignó esta información de manera correcta a aquellos di
 ![Imagen 9](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/HomeGateaway%20Config%20Basica.png)
 > Imagen 9 - Verificación direccionamiento Home Gateway.
 
+Para verificar la correcta asignación de información de direccionamiento por DHCP, se verificó que se hubiera configurado de manera completa la información (IP, máscara de subred, Puerta de enlace).
 
-Posteriormente, se realizó el proceso de configuración básica de los Switches y Routers, que consiste en los siguientes pasos: asignar el nombre, las claves de la consola, vty y el modo privilegiado y el mensaje del día. En este caso, y en la configuración avanzada, se utilizó el comando "copy running-config startup-config" para guardar los cambios[2] siempre que se terminara una configuración.
+![Imagen 10](https://github.com/Sloac21/ProyectoFinalRedes/blob/810e1794c1f5bf227944d2473f8590b03445ee66/Config%20Basica%20PC2.png)
+> Imagen 10 - Verificación DHCP. 
 
 ### 3.2 Configuración avanzada y creación de VLANs
 
