@@ -125,25 +125,25 @@ Para la configuración avanzada del controlador, una vez ingresada la informaci�
 
 Estando ya en esta herramienta, se deben realizar diferentes pasos para el correcto funcionamiento del controlador, siendo el primero la creación de una instancia preliminar para cada una de las Vlans con su respectivo numero utilizadas en la red "campus", así mismo, para cada instancia de las Vlans se ingresa los datos ("Vlan identifier", "IP address", "Netmask") correspondientes. A su vez, configurar que todas las instancias estén asignadas al puerto 1, debido a que este es que presenta la conexión entre el switch 3 y el controlador. El siguiente paso consiste en crear un nuevo perfil de la WAN, para la que se asigna el nombre de la red, se selecciona la "Interface" correspondiente de entre las instancias creadas anteriormente. Posteriormente en el apartado de seguridad, se selecciona el tipo de seguridad de la capa 2, para ello se selecciona WPA+WPA2, luego se selecciona la autenticación PSK ("Pre-Shared Key") y se establece la contraseña. Por último en la sección avanzada se habilita el "FlexConnect local switching" y "FlexConnect Local Auth" y se aplican los cambios. Este paso de crear un nuevo perfil de la WAN se repite con cada Vlan existente en la topología y para la sección de "DHCP server scope" se ingresa la IP del servidor DHCP existente en la topología del proyecto.
 
-![Imagen 13]()
+![Imagen 13](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Instancias%20VLANS.png)
 > Imagen 13 - Instancias preliminares Vlans.
 
-![Imagen 14]()
+![Imagen 14](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Instancia%20VLAN%2020.png)
 > Imagen 14 - Información de la instancia de la Vlan 20.
 
-![Imagen 15]()
+![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Perfiles%20WAN.png)
 > Imagen 15 - Perfiles WAN.
 
-![Imagen 16]()
+![Imagen 16](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Config%20general%20WAN.png)
 > Imagen 16 - Configuración WAN, apartado General.
 
-![Imagen 17]()
+![Imagen 17](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Seguridad%20capa%202%20WAN.png)
 > Imagen 17 - Configuración WAN, apartado Seguridad.
 
-![Imagen 18]()
+![Imagen 18](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Flex%20WAN.png)
 > Imagen 18 - Configuración WAN, apartado Avanzado.
 
-![Imagen 19]()
+![Imagen 19](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/DHCP%20Scope.png)
 > Imagen 19 - Configuración DHCP Scope.
 
 Una vez finalizada la configuración avanzada del controlador para el correcto funcionamiento del access point se debe de asignar la IP del controlador en el mismo con el fin de interconectar estos dos dispositivos y que se puedan conectar de manera inalámbrica a la red los dispositivos.
