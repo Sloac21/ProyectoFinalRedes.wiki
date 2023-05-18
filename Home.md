@@ -358,7 +358,7 @@ El protocolo STP fue configurado para evitar los bucles en la red, este protocol
 > Imagen 14 - Modelo OSI.
 
 ***
-## 5. Retos Presentados
+## 5. Recomendaciones del grupo de trabajo
 
 El reto más relevante se vio relacionado con el subneteo. Esto principalmente debido a que existen muchas diferentes opciones y métodos de llevar este proceso a cabo, por lo que evaluar todas las posibles opciones de subneteo, revisarlas detalladamente para luego filtrar hasta llegar a la opción más eficiente fue el reto para esta práctica de laboratorio. Cabe resaltar que gracias a las prácticas anteriores hacer todo el montaje y las configuraciones no fue de mayor complejidad, por lo cual no hubo retos nuevos con respecto a esta etapa sino que esta se complio sin pasar por ninguna complicacion.
 
