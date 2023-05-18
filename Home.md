@@ -216,16 +216,98 @@ En este caso del ejemplo (Imagen20), el paso a paso a seguir seria: show ip rout
 
 ### 3.4 Verificación General 
 
-Para poder verificar de manera final el funcionamiento general de la red LAN se realizaron pruebas de conectividad entre PC's de la misma VLAN (Imagen 8), PC's de distintas VLAN (Imagen 9) y de PC's con su puerta de enlace (Imagen 10). Para esto se utilizo el comando "ping", a continuación se muestran algunas de las pruebas exitosas al usar este comando.
+#### 3.4.1 Verificacion configuracion routers y switches
 
-![Imagen 8](https://github.com/Sloac21/WikiLab3/blob/97abb7a1779a7fa2a7233e58bc07ca696ee85097/Imagen%208%20Redes.png)
-> Imagen 8- Ping PC3 a PC7 (Misma VLAN).
+Para coprobar que la configuracion de los routers y switche fuera correcta se utilizo la Comand line Interface. Para verficar la correcta configuracion de los routers se utilizo el comando "show running-config" y comparar con la tabla de subneteo para verificar su correcta asignacion de informacion.
 
-![Imagen 9](https://github.com/Sloac21/WikiLab3/blob/97abb7a1779a7fa2a7233e58bc07ca696ee85097/Imagen%209%20Redes.png)
-> Imagen 9 - Ping PC3 a PC5 (Distinta VLAN).
+![Imagen 21]()
+> Imagen 21 -Verifiacion Informacion de direccionamiento SW.
 
-![Imagen 10](https://github.com/Sloac21/WikiLab3/blob/97abb7a1779a7fa2a7233e58bc07ca696ee85097/Imagen%2010%20Redes.png)
-> Imagen 10 - Ping PC0 a Puerta de Enlace.
+![Imagen 22]()
+> Imagen 22 -Verifiacion Informacion de direccionamiento Router.
+
+#### 3.4.2 Verificacion DHCP
+
+Para comprobar el correcto funcionamiento del protocolo DHCP, se reviso meticulosamente que aquellos dispositivos que debian de tener su informacion de direccionamiento dada por este protocolo lo tuvieran y que essta tuviera sentido. Es decir que tuviera asignada la direccion IP de manera correcta y perteneciese a la VLan si es que pertenecia a alguna de ellas. Que las puerta de enlace fuera la indicada, al igual, que la mascara de subred entre otra informacion de direccionamiento.
+
+![Imagen 23]()
+> Imagen 23 -Verifiacion Informacion de direccionamiento DHCP PC.
+
+![Imagen 24]()
+> Imagen 24 -Verifiacion Informacion de direccionamiento DHCP SW.
+
+#### 3.4.3 Verificacion asignacion Vlans
+
+Para verificar la correcta asignacion de las Vlans se utilizo el comando "show vlans brief" en los switches y se comprobo su correcta asignacion en el servidor DHCP en el apartado de servidores.
+
+![Imagen 25]()
+> Imagen 25 -Verificacion Vlans Switches.
+
+![Imagen 26]()
+> Imagen 26 -Verificacion Vlans Servidor DHCP.
+
+#### 3.4.4 Verificacion Conectividad Vlans
+
+###### 3.4.4.1 Conectiviad misma Vlan
+
+Con el fin de verificar la conenctividad entre mismas vlans se utilizo el comando "ping" en el apartado de Desktop y comand line. Con el fin de realizar un ping entre dos PC's pertenecientes a la misma Vlan.
+
+![Imagen 27]()
+> Imagen 27 -Verificacion conenctivida misma VLAN.
+
+###### 3.4.4.2 Conectiviad diferente Vlan
+
+Por el contrario, para comprobar la conenctividad entre diferentes Vlans se utilizo el comando "ping" en el apartado de Desktop y comand line. Con el fin de realizar un ping entre dos PC's pertenecientes a diferentes Vlans.
+
+![Imagen 28]()
+> Imagen 28 -Verificacion conenctivida diferente VLAN.
+
+#### 3.4.5 Verificacion Socket-TCP
+
+Para comprobar el Socket_TCP se deve ingresar al apartado de programacion de alguno de los dispositivos y correr el codigo realizdo y comprobar su correcto funcionamiento.
+
+![Imagen 29]()
+> Imagen 29 -Verificacion conenctivida diferente VLAN.
+
+#### 3.4.6 Verificacion RIPV2
+
+Para verificar el correcto enrutamiento RIPV2 se deve de acceder al comand line interface y utilizar el comando show ip-route. Una vez corrido este comando se podra observar redes identificadas con "R", estas redes son la prueba que se configuro de manera correcta el RIPV2 ya que estas fueron aprendidas con Rip.
+
+![Imagen 30]()
+> Imagen 30 -Verificacion RIPV2.
+
+#### 3.4.7 Verificacion servidores WEB Y DNS
+
+Para comprobar el correcto funcionamiento de los servidores web y DNS es intentar ingresar a la pagina web(mcs.net) desde alguno de los pc. Si se logra acceder de manera correcta se puede concluir el correcto funcionamiento de ambos servidores.
+
+![Imagen 31]()
+> Imagen 31 -Verificacion Servidores WEB Y DNS.
+
+#### 3.4.8 Verificacion Acesso a gestion IoT
+
+Para verificar que los host de mi casa inteligente y dispositivos IoT fueron configurados de manera correcta se debe de realizar dos verifiaciones. La primera siendo entrar a algun de los dispositivos en el apartado de desktop-->IoT monitor y acceder a este utilziando el usuario y contraseña "admin". Si se logra ingresar de manera exitosa se puede deducir que es configuro de manera correcta el host. Ahora bien, en este apartado se puede comprobar si se configuraron de manera correcta los dispositivos Iot si todos aparecen en el IoT monitor.
+
+![Imagen 32]()
+> Imagen 32 -Ingreso IoT monitor.
+
+![Imagen 32]()
+> Imagen 32 -Dispositivos IoT en el Monitor.
+
+#### 3.4.9 Verificacion controlar dispositivos IoT
+
+Para verificar el correcto funcionamiento del IoT en la casa inteligente es ingresar al IoT monitor y desde este controlar alguno de los dispositivos disponibles.
+
+![Imagen 33]()
+> Imagen 33 -Apertura garage IoT.
+
+#### 3.4.10 Verificacion acceso a pagina WEB
+
+Con el fin de verificar que todos los host pueden acceder a la pagina WEB se deve de acceder a web browser y buscar la pagina web mcs.net y verificar que se abra de manera correcta.
+
+![Imagen 34]()
+> Imagen 34 -Verificacion pagina web.
+
+
 
 ***
 ## 4. Respuesta a las preguntas y Protocolos Identificados
