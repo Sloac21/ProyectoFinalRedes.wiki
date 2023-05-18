@@ -197,6 +197,15 @@ Para la configuración del Cloud el cual actúa como la representación del inte
 
 ##### 3.2.6.1 Per Vlan Rapid Spanning Tree
 
+Para configurar el protocolo Per Valn Rapid Spanning Tree e evitar los loops a la hora de la comunicacion entres los Switches y que estos sean capaces de bloquear una Vlan si cerrase completamente. Se debe de seguir los siguientes comandos.
+
+switch# configure terminal
+switch(config)# spanning-tree mode rapid-pvst
+switch# configure terminal
+switch(config)# spanning-tree vlan-range
+
+Cabe aclarar que para el comando Vlan-range utilizamos desde la vlan 20 a la 99 con el fin de evitar los loops en la comunicacion y bloquear las Vlans nesesarias/utilizadas.
+
 ##### 3.2.6.2 RIPv2
 
 Para configurar los router para que soportaran el enrutamiento RIPV2 se tuvo que realizar los siguientes pasos. El primero siendo ingresar al router e ingresar al command line interface donde por medio del comando show ip route se nos desplegara las redes que están conectadas directamente al router; estas se pueden identificar con el identificador "C". Una vez identificadas estas redes utilizando los siguientes comandos podremos activar el RIPV2.
