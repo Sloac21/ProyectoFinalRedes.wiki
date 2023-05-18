@@ -261,7 +261,7 @@ Para comprobar el correcto funcionamiento del protocolo DHCP, se reviso meticulo
 
 #### 3.4.3 Verificacion asignacion Vlans
 
-Para verificar la correcta asignacion de las Vlans se utilizo el comando "show vlans brief" en los switches y se comprobo su correcta asignacion en el servidor DHCP en el apartado de servidores.
+Para verificar la correcta asignacion de las Vlans se utilizo el comando "show vlans brief" en los switches y se comparo la asignacion de los puertos a cada vlan con la tabla de asiganciones otorgada en el documento guia. Ademas, se comprobo su correcta asignacion en el servidor DHCP en el apartado de servicios para que asi cada uno de los dispositivos terminales que se encontrasen en cada una de las vlans tuvieran una informacion de direccionamiento correcta y acorde con la vlan a la que pertenecen.
 
 ![Imagen 34](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Vlan%20SW.png)
 > Imagen 34 -Verificacion Vlans Switches.
