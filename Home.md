@@ -190,7 +190,7 @@ Para la configuración de los host se deberá de configurar de manera muy simila
 
 Para la configuración del Cloud el cual actúa como la representación del internet. Se le Devia de hacer una pequeña configuración, entrando a "config" en el apartado de "connections" y entrar a cable. Una vez ingresado se tuvo que agregar de manera manual la conexión por cable y los puertos para su correcto funcionamiento.
 
-![Imagen 19](https://github.com/Sloac21/ProyectoFinalRedes/blob/f925e98d383dce05bef76ac3cfeeb46d856060e4/Config%20Avanzada%20Laptop.png)
+![Imagen 19](https://github.com/Sloac21/ProyectoFinalRedes/blob/e6b63e50afb16816ff68c601e37df1771856160c/Config%20Avanzada%20Cloud.png)
 > Imagen 19 -Ejemplo configuración Cloud.
 
 #### 3.2.6 Configuración Avanzada Per VLAN Rapid Spanning Tree y RIPv2
@@ -220,30 +220,27 @@ En este caso del ejemplo (Imagen20), el paso a paso a seguir seria: show ip rout
 
 Para coprobar que la configuracion de los routers y switche fuera correcta se utilizo la Comand line Interface. Para verficar la correcta configuracion de los routers se utilizo el comando "show running-config" y comparar con la tabla de subneteo para verificar su correcta asignacion de informacion.
 
-![Imagen 21]()
+![Imagen 21](https://github.com/Sloac21/ProyectoFinalRedes/blob/e6b63e50afb16816ff68c601e37df1771856160c/Verificacion%20Info%20Direccionamiento%20Sw.png)
 > Imagen 21 -Verifiacion Informacion de direccionamiento SW.
 
-![Imagen 22]()
+![Imagen 22](https://github.com/Sloac21/ProyectoFinalRedes/blob/e6b63e50afb16816ff68c601e37df1771856160c/Verificacion%20Info%20Direccionamiento%20Router.png)
 > Imagen 22 -Verifiacion Informacion de direccionamiento Router.
 
 #### 3.4.2 Verificacion DHCP
 
 Para comprobar el correcto funcionamiento del protocolo DHCP, se reviso meticulosamente que aquellos dispositivos que debian de tener su informacion de direccionamiento dada por este protocolo lo tuvieran y que essta tuviera sentido. Es decir que tuviera asignada la direccion IP de manera correcta y perteneciese a la VLan si es que pertenecia a alguna de ellas. Que las puerta de enlace fuera la indicada, al igual, que la mascara de subred entre otra informacion de direccionamiento.
 
-![Imagen 23]()
+![Imagen 23](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20PC.png)
 > Imagen 23 -Verifiacion Informacion de direccionamiento DHCP PC.
-
-![Imagen 24]()
-> Imagen 24 -Verifiacion Informacion de direccionamiento DHCP SW.
 
 #### 3.4.3 Verificacion asignacion Vlans
 
 Para verificar la correcta asignacion de las Vlans se utilizo el comando "show vlans brief" en los switches y se comprobo su correcta asignacion en el servidor DHCP en el apartado de servidores.
 
-![Imagen 25]()
+![Imagen 25](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Vlan%20SW.png)
 > Imagen 25 -Verificacion Vlans Switches.
 
-![Imagen 26]()
+![Imagen 26](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Vlan%20servidores%20DHCP.png)
 > Imagen 26 -Verificacion Vlans Servidor DHCP.
 
 #### 3.4.4 Verificacion Conectividad Vlans
@@ -252,59 +249,59 @@ Para verificar la correcta asignacion de las Vlans se utilizo el comando "show v
 
 Con el fin de verificar la conenctividad entre mismas vlans se utilizo el comando "ping" en el apartado de Desktop y comand line. Con el fin de realizar un ping entre dos PC's pertenecientes a la misma Vlan.
 
-![Imagen 27]()
+![Imagen 27](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Ping%20Misma%20Vlan.png)
 > Imagen 27 -Verificacion conenctivida misma VLAN.
 
 ###### 3.4.4.2 Conectiviad diferente Vlan
 
 Por el contrario, para comprobar la conenctividad entre diferentes Vlans se utilizo el comando "ping" en el apartado de Desktop y comand line. Con el fin de realizar un ping entre dos PC's pertenecientes a diferentes Vlans.
 
-![Imagen 28]()
+![Imagen 28](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Ping%20Diferente%20Vlan.jpg)
 > Imagen 28 -Verificacion conenctivida diferente VLAN.
 
 #### 3.4.5 Verificacion Socket-TCP
 
 Para comprobar el Socket_TCP se deve ingresar al apartado de programacion de alguno de los dispositivos y correr el codigo realizdo y comprobar su correcto funcionamiento.
 
-![Imagen 29]()
-> Imagen 29 -Verificacion conenctivida diferente VLAN.
+![Imagen 29](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Socket.jpg)
+> Imagen 29 -Verificacion Socket-TCP.
 
 #### 3.4.6 Verificacion RIPV2
 
 Para verificar el correcto enrutamiento RIPV2 se deve de acceder al comand line interface y utilizar el comando show ip-route. Una vez corrido este comando se podra observar redes identificadas con "R", estas redes son la prueba que se configuro de manera correcta el RIPV2 ya que estas fueron aprendidas con Rip.
 
-![Imagen 30]()
+![Imagen 30](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20RIPV2.png)
 > Imagen 30 -Verificacion RIPV2.
 
 #### 3.4.7 Verificacion servidores WEB Y DNS
 
 Para comprobar el correcto funcionamiento de los servidores web y DNS es intentar ingresar a la pagina web(mcs.net) desde alguno de los pc. Si se logra acceder de manera correcta se puede concluir el correcto funcionamiento de ambos servidores.
 
-![Imagen 31]()
+![Imagen 31](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Verificacion%20servidor%20web.png)
 > Imagen 31 -Verificacion Servidores WEB Y DNS.
 
 #### 3.4.8 Verificacion Acesso a gestion IoT
 
 Para verificar que los host de mi casa inteligente y dispositivos IoT fueron configurados de manera correcta se debe de realizar dos verifiaciones. La primera siendo entrar a algun de los dispositivos en el apartado de desktop-->IoT monitor y acceder a este utilziando el usuario y contraseña "admin". Si se logra ingresar de manera exitosa se puede deducir que es configuro de manera correcta el host. Ahora bien, en este apartado se puede comprobar si se configuraron de manera correcta los dispositivos Iot si todos aparecen en el IoT monitor.
 
-![Imagen 32]()
+![Imagen 32](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Ingreso%20IoT%20Monitor.png)
 > Imagen 32 -Ingreso IoT monitor.
 
-![Imagen 32]()
+![Imagen 32](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Dispositivo%20IoT%20Monitor.png)
 > Imagen 32 -Dispositivos IoT en el Monitor.
 
 #### 3.4.9 Verificacion controlar dispositivos IoT
 
 Para verificar el correcto funcionamiento del IoT en la casa inteligente es ingresar al IoT monitor y desde este controlar alguno de los dispositivos disponibles.
 
-![Imagen 33]()
+![Imagen 33](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Controlar%20dispositivos%20IoT%20.png)
 > Imagen 33 -Apertura garage IoT.
 
 #### 3.4.10 Verificacion acceso a pagina WEB
 
 Con el fin de verificar que todos los host pueden acceder a la pagina WEB se deve de acceder a web browser y buscar la pagina web mcs.net y verificar que se abra de manera correcta.
 
-![Imagen 34]()
+![Imagen 34](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Verificacion%20Web%20IoT.png)
 > Imagen 34 -Verificacion pagina web.
 
 
