@@ -75,6 +75,8 @@ Esta configuración básica consistió en la asignación de las IP, mascaras de 
 
 #### 3.1.1 Configuración básica switches y routers
 
+Para la configuración básica de los switches se abrió el apartado de "command line" y se ingresaron las líneas de comando respectivas para la asignación de un nombre, la contraseña del modo privilegiado, consola, vty y el mensaje del día. Sus respectivas líneas de comando se pueden encontrar en el material de estudio entregado por el docente[2]. Para los routers el procedimiento es exactamente el mismo que con los switches.
+
 #### 3.1.2 Configuración básica controlador
 
 Para la conexión de la red de los dispositivos inalámbricos en la red "Campus" se tuvo que configurar un controlador que gestionara los access points. Para la configuración básica de este, fue necesario asignarle una información de direccionamiento preliminar en el apartado de "management". Es decir, una dirección IP y máscara de subred cualesquiera, con el fin de poder acceder a la configuración final del controlador ingresando a partir de una PC en el apartado de "web browser" y en el navegador utilizando HTTPS y la IP asignada y añadir la información para el "login".
