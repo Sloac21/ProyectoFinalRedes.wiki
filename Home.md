@@ -340,7 +340,7 @@ Con el fin de verificar que todos los host pueden acceder a la pagina WEB se dev
 ***
 ## 4. RESULTADOS Y ANÁLISIS
 
-### Pregunta 1
+### 4.1 Pregunta 1
 
 Evaluar el flujo bidireccional de datos generado al acceder a la página alojada en el servidor Web por los nodos terminales de las diferentes redes que conforman la topología de la Figura 1, utilizando el servicio DNS. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 
@@ -365,7 +365,7 @@ Para dar respuesta a esta pregunta se deve de utilziar la herramienta de simulac
 ![Imagen 51](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Request%20PC1%20llega%20al%20Servidor%20DNS.png)
 > Imagen 51 -Request PC1 llega al servidor DNS.
 
-### Pregunta 2
+### 4.2 Pregunta 2
 
 Evaluar el flujo bidireccional de datos generado al acceder desde los nodos terminales, tipo smartphone y Laptop pertenecientes a la LAN Mi Casa “Inteligente”, a la interfaz gráfica de gestión de los dispositivos de Internet de las Cosas que se incluyen en Mi Casa “Inteligente”. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 
@@ -380,7 +380,7 @@ Similar a la anterio pregunta, para dar respuesta a esta pregunta se deve de uti
 ![Imagen 54](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Laptop0%20Request%20llega%20al%20HOME%20GATEAWAY%20y%20manda%20TCP%20a%20los%20dispo%20IoT.png)
 > Imagen 54 -Request laptop0 llega al HOME GATEAWAY desde el internet y manda TCP a los dispositivos IoT .
 
-### Pregunta 3
+### 4.3 Pregunta 3
 
 Evaluar el flujo bidireccional de datos generado por los PCs de la red “Campus” al ejecutar el script cliente basado en socket TCP y al conectarse con el servidor socket-TCP corriendo en el Servidor Web. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 
