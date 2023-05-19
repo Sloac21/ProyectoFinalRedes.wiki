@@ -62,6 +62,11 @@ A partir del subneteo realizado y de tomar en cuenta la tabla de asignaciones VL
 ![Image 4](https://github.com/Sloac21/ProyectoFinalRedes/blob/main/Tabla%20direccionamiento.png)
 > Imagen 4 - Tabla de Direccionamiento.
 
+Adicionalmente, el grupo encontro pertinente desarrollar una tabla adicional indicando las direcciones asignadas a cada una de las interfaces y subinterfaces de los routers, ademas de indicar a que red pertenecen, disponible en la Imagen 5.
+
+![Image 5](https://github.com/Sloac21/ProyectoFinalRedes/blob/main/Tabla%20direccionamiento.png)
+> Imagen 5 - Tabla IPs interfaces routers.
+
  
 ***
 
@@ -81,11 +86,11 @@ Para la configuración básica de los switches se abrió el apartado de "command
 
 Para la conexión de la red de los dispositivos inalámbricos en la red "Campus" se tuvo que configurar un controlador que gestionara los access points. Para la configuración básica de este, fue necesario asignarle una información de direccionamiento preliminar en el apartado de "management". Es decir, una dirección IP y máscara de subred cualesquiera, con el fin de poder acceder a la configuración final del controlador ingresando a partir de una PC en el apartado de "web browser" y en el navegador utilizando HTTPS y la IP asignada y añadir la información para el "login" que permite realizar la posterior configuración avanzada, la cual se explicará más adelante.
 
-![Imagen 5](https://github.com/Sloac21/ProyectoFinalRedes/blob/a85589f31d9ef9a59c022fddb0ca2e6cdde64274/Controlador%20Basic%20Config%20Mangment.png)
-> Imagen 5 - Información direccionamiento preliminar.
+![Imagen 6](https://github.com/Sloac21/ProyectoFinalRedes/blob/a85589f31d9ef9a59c022fddb0ca2e6cdde64274/Controlador%20Basic%20Config%20Mangment.png)
+> Imagen 6 - Información direccionamiento preliminar.
 
-![Imagen 6](https://github.com/Sloac21/ProyectoFinalRedes/blob/a85589f31d9ef9a59c022fddb0ca2e6cdde64274/Login%20Controlador.png)
-> Imagen 6 - Ingreso por HTTPS.
+![Imagen 7](https://github.com/Sloac21/ProyectoFinalRedes/blob/a85589f31d9ef9a59c022fddb0ca2e6cdde64274/Login%20Controlador.png)
+> Imagen 7 - Ingreso por HTTPS.
 
 #### 3.1.3 Configuración access points
 
@@ -96,23 +101,23 @@ Para la conexión de la red de los dispositivos inalámbricos en la red "Campus"
 
 Para verificar que se asignó esta información de manera correcta a aquellos dispositivos configurados manualmente, se hizo uso de la tabla de subneteo para asignar la información correspondiente a cada uno es el apartado "config", para luego hacer una comparación y rectificar que dicha información fuera igual a la existente en la tabla de subneteo.
 
-![Imagen 7](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/Servidor%20DNS%20Config%20Basica.png)
-> Imagen 7 - Verificación direccionamiento servidor DNS.
+![Imagen 8](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/Servidor%20DNS%20Config%20Basica.png)
+> Imagen 8 - Verificación direccionamiento servidor DNS.
 
-![Imagen 8](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/SW%20ISP%20Config%20Basica.png)
-> Imagen 8 - Verificación direccionamiento router ISP.
+![Imagen 9](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/SW%20ISP%20Config%20Basica.png)
+> Imagen 9 - Verificación direccionamiento router ISP.
 
-![Imagen 9](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/HomeGateaway%20Config%20Basica.png)
-> Imagen 9 - Verificación direccionamiento Home Gateway.
+![Imagen 10](https://github.com/Sloac21/ProyectoFinalRedes/blob/35e8d06d88cb1e6908e56e7b761327506c9d185e/HomeGateaway%20Config%20Basica.png)
+> Imagen 10- Verificación direccionamiento Home Gateway.
 
 Para verificar que la información de direccionamiento por DHCP estuviera asignada de manera correcta, el grupo de trabajo así mismo revisó la asignación de IP y máscara de subred del servidor DHCP y que se hubiera configurado de manera completa la información (IP, máscara de subred, puerta de enlace) de aquellos dispositivos que contaban con las asignación mediante dicho protocolo.
 
-![Imagen 10](https://github.com/Sloac21/ProyectoFinalRedes/blob/2a121e0af6cf3e7972f2dcd290bcd1f94bedbca1/Config%20Basica%20Servidor%20DHCP.png)
+![Imagen 11](https://github.com/Sloac21/ProyectoFinalRedes/blob/2a121e0af6cf3e7972f2dcd290bcd1f94bedbca1/Config%20Basica%20Servidor%20DHCP.png)
 ![Imagen](https://github.com/Sloac21/ProyectoFinalRedes/blob/2a121e0af6cf3e7972f2dcd290bcd1f94bedbca1/Config%20Basica%20Servidor%20DHCP%202.png)
-> Imagen 10 - Asignacion IP mascara de subred y puerta de enlace.
+> Imagen 11 - Asignacion IP mascara de subred y puerta de enlace.
 
-![Imagen 11](https://github.com/Sloac21/ProyectoFinalRedes/blob/810e1794c1f5bf227944d2473f8590b03445ee66/Config%20Basica%20PC2.png)
-> Imagen 11 - Verificación DHCP en PC 2. 
+![Imagen 12](https://github.com/Sloac21/ProyectoFinalRedes/blob/810e1794c1f5bf227944d2473f8590b03445ee66/Config%20Basica%20PC2.png)
+> Imagen 12 - Verificación DHCP en PC 2. 
 
 ### 3.2 Configuración avanzada y creación de VLANs.
 
@@ -120,53 +125,53 @@ Para verificar que la información de direccionamiento por DHCP estuviera asigna
 
 Para la configuración avanzada del controlador, una vez ingresada la información del login y hecho este en la plataforma, se abrirá la herramienta para la configuración avanzada del controlador.
 
-![Imagen 12](https://github.com/Sloac21/ProyectoFinalRedes/blob/1f8ae4bbff07692ff7b3dd5e2e7cec5ddcf4df79/Configuracion%20Controlador.png)
-> Imagen 12 - Configuración avanzada controlador.
+![Imagen 13](https://github.com/Sloac21/ProyectoFinalRedes/blob/1f8ae4bbff07692ff7b3dd5e2e7cec5ddcf4df79/Configuracion%20Controlador.png)
+> Imagen 13 - Configuración avanzada controlador.
 
 Estando ya en esta herramienta, se deben realizar diferentes pasos para el correcto funcionamiento del controlador, siendo el primero la creación de una interfaz preliminar para cada una de las Vlans con su respectivo numero utilizadas en la red "campus", así mismo, para cada instancia de las Vlans se ingresa los datos ("Vlan identifier", "IP address", "Netmask") correspondientes. A su vez, configurar que todas las instancias estén asignadas al puerto 1, debido a que este es que presenta la conexión entre el switch 3 y el controlador. El siguiente paso consiste en crear un nuevo perfil de la WAN, para la que se asigna el nombre de la red, se selecciona la "Interface" correspondiente de entre las instancias creadas anteriormente. Posteriormente en el apartado de seguridad, se selecciona el tipo de seguridad de la capa 2, para ello se selecciona WPA+WPA2, luego se selecciona la autenticación PSK ("Pre-Shared Key") y se establece la contraseña (en este caso se utilizo Cisco123 en cada una de las WLANs). Por último en la sección avanzada se habilita el "FlexConnect local switching" y "FlexConnect Local Auth" y se aplican los cambios. Este paso anterirmente mencionado (crear un nuevo perfil de la WLAN) se repite con cada Vlan existente en la topología y teniendo en cuenta que se quiere utilizar asignacion de informacion de direccionamiento de forma dinamica con el servidor DHCP se de ingresar la IP del servidor DHCP existente en la topología del proyecto.
 
-![Imagen 13](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Instancias%20VLANS.png)
-> Imagen 13 - Instancias preliminares Vlans.
+![Imagen 14](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Instancias%20VLANS.png)
+> Imagen 14 - Instancias preliminares Vlans.
 
-![Imagen 14](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Instancia%20VLAN%2020.png)
-> Imagen 14 - Información de la instancia de la Vlan 20.
+![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Instancia%20VLAN%2020.png)
+> Imagen 15 - Información de la instancia de la Vlan 20.
 
-![Imagen 15](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Perfiles%20WAN.png)
-> Imagen 15 - Perfiles WAN.
+![Imagen 16](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Perfiles%20WAN.png)
+> Imagen 16 - Perfiles WAN.
 
-![Imagen 16](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Config%20general%20WAN.png)
-> Imagen 16 - Configuración WAN, apartado General.
+![Imagen 17](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Config%20general%20WAN.png)
+> Imagen 17 - Configuración WAN, apartado General.
 
-![Imagen 17](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Seguridad%20capa%202%20WAN.png)
-> Imagen 17 - Configuración WAN, apartado Seguridad.
+![Imagen 18](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Seguridad%20capa%202%20WAN.png)
+> Imagen 18 - Configuración WAN, apartado Seguridad.
 
-![Imagen 18](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Flex%20WAN.png)
-> Imagen 18 - Configuración WAN, apartado Avanzado.
+![Imagen 19](https://github.com/Sloac21/ProyectoFinalRedes/blob/811b22b1755112a44fd8594cf36411373fb925ea/Flex%20WAN.png)
+> Imagen 19 - Configuración WAN, apartado Avanzado.
 
 Una vez finalizada la configuración avanzada del controlador para el correcto funcionamiento del access point se debe de asignar la IP del controlador en el mismo con el fin de interconectar estos dos dispositivos y que se puedan conectar de manera inalámbrica a la red los dispositivos.
 
-![Imagen 19](https://github.com/Sloac21/ProyectoFinalRedes/blob/f4a2b045a0d8bcf03a9923497c8129eba1e30db6/Acces%20Point%20Conecciones.png)
-> Imagen 19 - Access Point Conexiones.
+![Imagen 20](https://github.com/Sloac21/ProyectoFinalRedes/blob/f4a2b045a0d8bcf03a9923497c8129eba1e30db6/Acces%20Point%20Conecciones.png)
+> Imagen 20 - Access Point Conexiones.
 
 
 #### 3.2.2 Configuración avanzada DHCP
 
 Una vez realizada la configuración básica del servidor DHCP se debe de acceder al apartado de "services" del mismo y activar los servicios de DHCP en el puerto deseado. Al realizar esta activación se deberá de añadir cada una de las Vlans de la red "Campus" en este apartado. Cada una de ellas deberá ser agregada con la siguiente información: puerta de enlace, DNS server, primera IP, mascara de sub red y numero de usuarios. Una vez asignada esta información de direccionamiento se deberá agregar cada una de las Vlans con el mismos proceso hasta completar las 4 necesarias (VLAN: 20, 35, 40 y 55).
 
-![Imagen 20](https://github.com/Sloac21/ProyectoFinalRedes/blob/ac19406f80b219796f8f64468fe5028ac0fea518/Asignacion%20Vlans%20servidor%20DHCP.png)
-> Imagen 20 -Creación y asignación de Vlans Servidor DHCP.
+![Imagen 21](https://github.com/Sloac21/ProyectoFinalRedes/blob/ac19406f80b219796f8f64468fe5028ac0fea518/Asignacion%20Vlans%20servidor%20DHCP.png)
+> Imagen 21 -Creación y asignación de Vlans Servidor DHCP.
 
 #### 3.2.3 Configuración Avanzada Lan servidores
 
 Una vez realizada la configuración básica de los servidores DNS y WEB se puede dar paso a la configuración avanzada. EL primer paso es entrar al apartado se servicios del servidor WEB y activar el apartado HTTP (puerto 80) y desactivar el apartado HTTPS. Una vez hecha esta activación se deberá subir los archivos HTML, CSS y imágenes utilizadas para la pagina WEB hecha.
 
-![Imagen 21](https://github.com/Sloac21/ProyectoFinalRedes/blob/1e2e45a77ed42ced79435e156b0a32c8a575f97d/Config%20Avanzada%20Servidor%20WEB.png)
-> Imagen 21 -Configuración Servidor WEB.
+![Imagen 22](https://github.com/Sloac21/ProyectoFinalRedes/blob/1e2e45a77ed42ced79435e156b0a32c8a575f97d/Config%20Avanzada%20Servidor%20WEB.png)
+> Imagen 22 -Configuración Servidor WEB.
 
 Finalizada la configuración del servidor WEB se debe de configurar el servidor de DNS. Esta configuración consiste en ingresar al apartado de servicios del servidor y entrar a DNS. Estando en este apartado se asignara el nombre del dominio, en este caso será mcs.net (iniciales del grupo de trabajo), al igual que la IP del servidor WEB.
 
-![Imagen 22](https://github.com/Sloac21/ProyectoFinalRedes/blob/3eff7a1b841dd1edf986f7f64d08dce28b81fb5f/Config%20Avanzada%20Servidor%20DNS.png)
-> Imagen 22 -Configuración Servidor DNS.
+![Imagen 23](https://github.com/Sloac21/ProyectoFinalRedes/blob/3eff7a1b841dd1edf986f7f64d08dce28b81fb5f/Config%20Avanzada%20Servidor%20DNS.png)
+> Imagen 23 -Configuración Servidor DNS.
 
 #### 3.2.4 Configuración Avanzada Mi Casa Inteligente (Iot)
 
@@ -174,16 +179,16 @@ Finalizada la configuración del servidor WEB se debe de configurar el servidor 
 
 Para la configuración avanzada de Mi casa Inteligente y que funcionaran los dispositivos Iot se tuvo que realizar varios pasos para su correcto funcionamiento. El primer paso consistía en la configuración del HomeGateaway, el cual es el dispositivo central y más importante para la funcionalidad. Dado que es al cual se le conectarán de manera inalámbrica los dispositivos Iot y host, al igual, que el dispositivo que les dará salida al cloud (internet) a dichos elementos. Es por esta razón que el Homegateaway se le configuraron dos informaciones de direccionamiento una para la comunicación con el internet y la otra para la comunicación entre la misma LAN en el apartado de "config" respectivo.
 
-![Imagen 23](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20LAN.png)
-> Imagen 23 -Configuración LAN Homegateaway.
+![Imagen 24](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20LAN.png)
+> Imagen 24 -Configuración LAN Homegateaway.
 
-![Imagen 24](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20Internet.png)
-> Imagen 24 -Configuración Internet Homegateway.
+![Imagen 25](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20Internet.png)
+> Imagen 25 -Configuración Internet Homegateway.
 
 Al finalizar esta conexión se hace pertinente configurar en el apartado de config-->Wireless el SSID, el alcance del Homegateaway y el modo de autenticación (contraseña utilizada para ingresar el dispositivo). En este caso se decidió utilizar una cobertura de 500 metros y una autenticación de WPA2-PSK siendo la contraseña "cisco123"
 
-![Imagen 25](https://github.com/Sloac21/ProyectoFinalRedes/blob/e831b29f277c158068d781169c4482213ebd1c7e/Config%20Avanzada%20HG%20wireless.png)
-> Imagen 25 -Configuración Wireless.
+![Imagen 26](https://github.com/Sloac21/ProyectoFinalRedes/blob/e831b29f277c158068d781169c4482213ebd1c7e/Config%20Avanzada%20HG%20wireless.png)
+> Imagen 26 -Configuración Wireless.
 
 Para finalizar, es pertinente mencionar que se debe utilizar un dispositivo (cable modem) para que sea posible la conexión entre el homegateaway y el cloud (internet). Este dispositivo se podría decir que es intermediario, ya que no se le debe de configurar ninguna información pero aun así es necesario para el funcionamiento de la red en packet tracer.
 
@@ -191,25 +196,25 @@ Para finalizar, es pertinente mencionar que se debe utilizar un dispositivo (cab
 
 Una vez realizada la conexión del Home gateaway es pertinente que el siguiente paso a seguir sea la configuración de los dispositivos IoT. Dicha configuración consiste en entrar al apartado de "config" de cada uno de ellos y configurar en el apartado "wireless" la siguiente información. El SSID en cada uno de los dispositivos debe de coincidir con el SSID configurado en el home gateaway, en segundo lugar se deberá seleccionar la autenticación WPA2-PSk e ingresar la contraseña establecida en el home gatewaway (cisco123). Para finalizar en el apartado de "config" de cada uno de los dispositivos se deberá de escoger en el apartado IoT server el apartado Home Gateaway. Este proceso se deberá de realizar en todos los dispositivos IoT en la LAN Mi Casa Inteligente.
 
-![Imagen 26](https://github.com/Sloac21/ProyectoFinalRedes/blob/1b5ffb371c8b22d0ff9e4428835dc15fed6bfad1/Config%20Avanzada%20IoT%20device%20Server.png)
-> Imagen 26 -Ejemplo configuración Iot server.
+![Imagen 27](https://github.com/Sloac21/ProyectoFinalRedes/blob/1b5ffb371c8b22d0ff9e4428835dc15fed6bfad1/Config%20Avanzada%20IoT%20device%20Server.png)
+> Imagen 27 -Ejemplo configuración Iot server.
 
-![Imagen 27](https://github.com/Sloac21/ProyectoFinalRedes/blob/1b5ffb371c8b22d0ff9e4428835dc15fed6bfad1/Config%20Avanzada%20IoT%20wireless.png)
-> Imagen 27 -Ejemplo configuración IoT wireless.
+![Imagen 28](https://github.com/Sloac21/ProyectoFinalRedes/blob/1b5ffb371c8b22d0ff9e4428835dc15fed6bfad1/Config%20Avanzada%20IoT%20wireless.png)
+> Imagen 28 -Ejemplo configuración IoT wireless.
 
 ###### 3.2.4.3 Configuración Host
 
 Para la configuración de los host se deberá de configurar de manera muy similar a los dispositivos IoT ya que es necesario ingresar a cada uno de ellos y en el apartado de config--> Wireless configurar el SSID para que coincida con el del Home Gateaway, al igual que la autenticación WPA2-PSk y la contraseña "cisco123". El host pc se deberá de conectar por medio de un cable fast ethernet al Home Gateaway y en la configuración del mismo se deberá hacer la comprobación de que que su puerta de enlace sea la del Home Gateaway.
 
-![Imagen 28](https://github.com/Sloac21/ProyectoFinalRedes/blob/f925e98d383dce05bef76ac3cfeeb46d856060e4/Config%20Avanzada%20Laptop.png)
-> Imagen 28 -Ejemplo configuración Host.
+![Imagen 29](https://github.com/Sloac21/ProyectoFinalRedes/blob/f925e98d383dce05bef76ac3cfeeb46d856060e4/Config%20Avanzada%20Laptop.png)
+> Imagen 29 -Ejemplo configuración Host.
 
 #### 3.2.5 Configuración Avanzada Cloud
 
 Para la configuración del Cloud el cual actúa como la representación del internet. Se le Devia de hacer una pequeña configuración, entrando a "config" en el apartado de "connections" y entrar a cable. Una vez ingresado se tuvo que agregar de manera manual la conexión por cable y los puertos para su correcto funcionamiento.
 
-![Imagen 29](https://github.com/Sloac21/ProyectoFinalRedes/blob/e6b63e50afb16816ff68c601e37df1771856160c/Config%20Avanzada%20Cloud.png)
-> Imagen 29 -Ejemplo configuración Cloud.
+![Imagen 30](https://github.com/Sloac21/ProyectoFinalRedes/blob/e6b63e50afb16816ff68c601e37df1771856160c/Config%20Avanzada%20Cloud.png)
+> Imagen 30 -Ejemplo configuración Cloud.
 
 #### 3.2.6 Configuración Avanzada Per VLAN Rapid Spanning Tree y RIPv2
 
@@ -235,8 +240,8 @@ network: y se podrá la direcciones de las redes que aparezcan con el identifica
 
 Este proceso de deberá realizar en cada unos de los router que requieran soportar este enrutamiento, añadiendo las redes que aparezcan como se mencionó anteriormente con "C" y utilizando los comandos mencionados.
 
-![Imagen 30](https://github.com/Sloac21/ProyectoFinalRedes/blob/807aa16d53a9e1e577983ec4c55fc3580929b8f5/Config%20Avanzada%20Ip%20Route.png)
-> Imagen 30 -Ejemplo configuración RIPV2 en un Router.
+![Imagen 31](https://github.com/Sloac21/ProyectoFinalRedes/blob/807aa16d53a9e1e577983ec4c55fc3580929b8f5/Config%20Avanzada%20Ip%20Route.png)
+> Imagen 31 -Ejemplo configuración RIPV2 en un Router.
 
 En este caso del ejemplo (Imagen20), el paso a paso a seguir seria: show ip route, observar las redes conectadas con el identificador "C" y proceder a utilizar los comandos: Router rip, version 2, network 11.130.3.0, network... hasta haber completado todas las redes requeridas. Una vez realizado este proceso en los routers estos se encargaran de intercambiar información entre ellos sobres las redes disponibles en cada uno de ellos.
 
@@ -246,28 +251,28 @@ En este caso del ejemplo (Imagen20), el paso a paso a seguir seria: show ip rout
 
 Para coprobar que la configuracion de los routers y switche fuera correcta se utilizo la Comand line Interface. Para verficar la correcta configuracion de los routers se utilizo el comando "show running-config" y comparar con la tabla de subneteo para verificar su correcta asignacion de informacion.
 
-![Imagen 31](https://github.com/Sloac21/ProyectoFinalRedes/blob/e6b63e50afb16816ff68c601e37df1771856160c/Verificacion%20Info%20Direccionamiento%20Sw.png)
-> Imagen 31 -Verifiacion Informacion de direccionamiento SW.
+![Imagen 32](https://github.com/Sloac21/ProyectoFinalRedes/blob/e6b63e50afb16816ff68c601e37df1771856160c/Verificacion%20Info%20Direccionamiento%20Sw.png)
+> Imagen 32 -Verifiacion Informacion de direccionamiento SW.
 
-![Imagen 32](https://github.com/Sloac21/ProyectoFinalRedes/blob/e6b63e50afb16816ff68c601e37df1771856160c/Verificacion%20Info%20Direccionamiento%20Router.png)
-> Imagen 32 -Verifiacion Informacion de direccionamiento Router.
+![Imagen 33](https://github.com/Sloac21/ProyectoFinalRedes/blob/e6b63e50afb16816ff68c601e37df1771856160c/Verificacion%20Info%20Direccionamiento%20Router.png)
+> Imagen 33 -Verifiacion Informacion de direccionamiento Router.
 
 #### 3.4.2 Verificacion DHCP
 
 Para comprobar el correcto funcionamiento del protocolo DHCP, se reviso meticulosamente que aquellos dispositivos que debian de tener su informacion de direccionamiento dada por este protocolo lo tuvieran y que essta tuviera sentido. Es decir que tuviera asignada la direccion IP de manera correcta y perteneciese a la VLan si es que pertenecia a alguna de ellas. Que las puerta de enlace fuera la indicada, al igual, que la mascara de subred entre otra informacion de direccionamiento.
 
-![Imagen 33](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20PC.png)
-> Imagen 33 -Verifiacion Informacion de direccionamiento DHCP PC.
+![Imagen 34](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20PC.png)
+> Imagen 34 -Verifiacion Informacion de direccionamiento DHCP PC.
 
 #### 3.4.3 Verificacion asignacion Vlans
 
 Para verificar la correcta asignacion de las Vlans se utilizo el comando "show vlans brief" en los switches y se comparo la asignacion de los puertos a cada vlan con la tabla de asiganciones otorgada en el documento guia. Ademas, se comprobo su correcta asignacion en el servidor DHCP en el apartado de servicios para que asi cada uno de los dispositivos terminales que se encontrasen en cada una de las vlans tuvieran una informacion de direccionamiento correcta y acorde con la vlan a la que pertenecen.
 
-![Imagen 34](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Vlan%20SW.png)
-> Imagen 34 -Verificacion Vlans Switches.
+![Imagen 35](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Vlan%20SW.png)
+> Imagen 35 -Verificacion Vlans Switches.
 
-![Imagen 35](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Vlan%20servidores%20DHCP.png)
-> Imagen 35 -Verificacion Vlans Servidor DHCP.
+![Imagen 36](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Vlan%20servidores%20DHCP.png)
+> Imagen 36 -Verificacion Vlans Servidor DHCP.
 
 #### 3.4.4 Verificacion Conectividad Vlans
 
@@ -275,60 +280,60 @@ Para verificar la correcta asignacion de las Vlans se utilizo el comando "show v
 
 Con el fin de verificar la conenctividad entre mismas vlans se utilizo el comando "ping" en el apartado de Desktop y comand line. Con el fin de realizar un ping entre dos PC's pertenecientes a la misma Vlan.
 
-![Imagen 36](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Ping%20Misma%20Vlan.png)
-> Imagen 36 -Verificacion conenctivida misma VLAN.
+![Imagen 37](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Ping%20Misma%20Vlan.png)
+> Imagen 37 -Verificacion conenctivida misma VLAN.
 
 ###### 3.4.4.2 Conectiviad diferente Vlan
 
 Por el contrario, para comprobar la conenctividad entre diferentes Vlans se utilizo el comando "ping" en el apartado de Desktop y comand line. Con el fin de realizar un ping entre dos PC's pertenecientes a diferentes Vlans.
 
-![Imagen 37](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Ping%20Diferente%20Vlan.jpg)
-> Imagen 37 -Verificacion conenctivida diferente VLAN.
+![Imagen 38](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Ping%20Diferente%20Vlan.jpg)
+> Imagen 38 -Verificacion conenctivida diferente VLAN.
 
 #### 3.4.5 Verificacion Socket-TCP
 
 Para comprobar el Socket_TCP se deve ingresar al apartado de programacion de alguno de los dispositivos y correr el codigo realizdo y comprobar su correcto funcionamiento.
 
-![Imagen 38](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Socket.jpg)
-> Imagen 38 -Verificacion Socket-TCP.
+![Imagen 39](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Socket.jpg)
+> Imagen 39 -Verificacion Socket-TCP.
 
 #### 3.4.6 Verificacion RIPV2
 
 Para verificar el correcto enrutamiento RIPV2 se deve de acceder al comand line interface y utilizar el comando show ip-route. Una vez corrido este comando se podra observar redes identificadas con "R", estas redes son la prueba que se configuro de manera correcta el RIPV2 ya que estas fueron aprendidas con Rip.
 
-![Imagen 39](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20RIPV2.png)
-> Imagen 39 -Verificacion RIPV2.
+![Imagen 40](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20RIPV2.png)
+> Imagen 40 -Verificacion RIPV2.
 
 #### 3.4.7 Verificacion servidores WEB Y DNS
 
 Para comprobar el correcto funcionamiento de los servidores web y DNS es intentar ingresar a la pagina web(mcs.net) desde alguno de los pc. Si se logra acceder de manera correcta se puede concluir el correcto funcionamiento de ambos servidores.
 
-![Imagen 40](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Verificacion%20servidor%20web.png)
-> Imagen 40 -Verificacion Servidores WEB Y DNS.
+![Imagen 41](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Verificacion%20servidor%20web.png)
+> Imagen 41 -Verificacion Servidores WEB Y DNS.
 
 #### 3.4.8 Verificacion Acesso a gestion IoT
 
 Para verificar que los host de mi casa inteligente y dispositivos IoT fueron configurados de manera correcta se debe de realizar dos verifiaciones. La primera siendo entrar a algun de los dispositivos en el apartado de desktop-->IoT monitor y acceder a este utilziando el usuario y contraseña "admin". Si se logra ingresar de manera exitosa se puede deducir que es configuro de manera correcta el host. Ahora bien, en este apartado se puede comprobar si se configuraron de manera correcta los dispositivos Iot si todos aparecen en el IoT monitor.
 
-![Imagen 41](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Ingreso%20IoT%20Monitor.png)
-> Imagen 41 -Ingreso IoT monitor.
+![Imagen 42](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Ingreso%20IoT%20Monitor.png)
+> Imagen 42 -Ingreso IoT monitor.
 
-![Imagen 42](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Dispositivo%20IoT%20Monitor.png)
-> Imagen 42 -Dispositivos IoT en el Monitor.
+![Imagen 43](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Dispositivo%20IoT%20Monitor.png)
+> Imagen 43 -Dispositivos IoT en el Monitor.
 
 #### 3.4.9 Verificacion controlar dispositivos IoT
 
 Para verificar el correcto funcionamiento del IoT en la casa inteligente es ingresar al IoT monitor y desde este controlar alguno de los dispositivos disponibles.
 
-![Imagen 43](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Controlar%20dispositivos%20IoT%20.png)
-> Imagen 43 -Apertura garage IoT.
+![Imagen 44](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Controlar%20dispositivos%20IoT%20.png)
+> Imagen 44 -Apertura garage IoT.
 
 #### 3.4.10 Verificacion acceso a pagina WEB
 
 Con el fin de verificar que todos los host pueden acceder a la pagina WEB se deve de acceder a web browser y buscar la pagina web mcs.net y verificar que se abra de manera correcta.
 
-![Imagen 44](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Verificacion%20Web%20IoT.png)
-> Imagen 44 -Verificacion pagina web.
+![Imagen 45](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Verificacion%20Web%20IoT.png)
+> Imagen 45 -Verificacion pagina web.
 
 
 
@@ -355,24 +360,24 @@ Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿
 Verifique  que el  protocolo  STP  esté  configurado.  ¿Qué  comando  CISCO  debe utilizar? ¿Cuál  Switch  fue asignado como puenteraíz?¿Por qué?
 - Para verificar la información del protocolo STP utilizamos el comando "show spanning-tree" en el switch 1. Con la información dada a partir de ejecutar el comando, podemos saber que el switch 1 fue asignado como puente raíz ya que hay un mensaje explicito que lo afirma (Imagen 10). Esto debido al análisis de 2 ítems o características, las cuales son la prioridad y MAC address buscando el valor mas bajo.
 
-![Imagen 45](https://github.com/Sloac21/WikiLab3/blob/b7dc2d59e29ea4f71fdaf880311a7c6f26cbf8ac/Imagen%2011%20Redes.png)
-> Imagen 45 - Comando show spanning-tree SW1.
+![Imagen 46](https://github.com/Sloac21/WikiLab3/blob/b7dc2d59e29ea4f71fdaf880311a7c6f26cbf8ac/Imagen%2011%20Redes.png)
+> Imagen 46 - Comando show spanning-tree SW1.
 
 Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 - Para acceder a telnet se usara el comando "telnet _ip address_" de esta forma podremos acceder y configurar un router o switch remotamente (Imagen 12).
 
-![Imagen 46](https://github.com/Sloac21/WikiLab3/blob/35bf35c655bcf51bc9e1df4f16e1a07c0b671d29/Imagen%2012%20Redes.png)
-> Imagen 46 - Telnet desde PC0 hacia Sw1.
+![Imagen 47](https://github.com/Sloac21/WikiLab3/blob/35bf35c655bcf51bc9e1df4f16e1a07c0b671d29/Imagen%2012%20Redes.png)
+> Imagen 47 - Telnet desde PC0 hacia Sw1.
 
 Finalmente, se utilizo la herramienta de simulación (Imagen 13) para analizar y ver de una manera mas detallada los protocolos al momento de generar trafico. En este caso centrándonos en los protocolos STP y ARP. 
 
-![Imagen 47](https://github.com/Sloac21/WikiLab3/blob/6d49a5ddeaa86b70e508d3d59f29f490bd20ef31/Imagen%2013%20Redes.png)
-> Imagen 47 - Herramienta de simulación.
+![Imagen 48](https://github.com/Sloac21/WikiLab3/blob/6d49a5ddeaa86b70e508d3d59f29f490bd20ef31/Imagen%2013%20Redes.png)
+> Imagen 48 - Herramienta de simulación.
 
 El protocolo STP fue configurado para evitar los bucles en la red, este protocolo lo podemos ver activo al momento de ejecutar, por ejemplo, el comando ping desde alguno de los dispositivos asegurando de esta forma un trafico ideal de la información y los datos. Por otro lado el protocolo ARP también lo logramos ver presente al momento de intentar mandar un mensaje, mas específicamente en este ejemplo el router realiza el protocolo ARP para solicitar la dirección física del dispositivo al cual le quiere enviar el mensaje. Esto se puede ver claramente en la Imagen 13 en donde se construye y se envía una petición por el puerto fa0/1 del R1.
 
-![Imagen 48](https://github.com/Sloac21/WikiLab3/blob/e8e23f8edf4d37d58d248968038ff67de4cbc0ef/Imagen%2014%20Redes.png)
-> Imagen 48 - Modelo OSI.
+![Imagen 49](https://github.com/Sloac21/WikiLab3/blob/e8e23f8edf4d37d58d248968038ff67de4cbc0ef/Imagen%2014%20Redes.png)
+> Imagen 49 - Modelo OSI.
 
 ***
 ## 5. Retos y Recomendaciones del grupo de trabajo
