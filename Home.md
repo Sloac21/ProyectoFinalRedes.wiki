@@ -338,46 +338,69 @@ Con el fin de verificar que todos los host pueden acceder a la pagina WEB se dev
 
 
 ***
-## 4. Respuesta a las preguntas y Protocolos Identificados
+## 4. RESULTADOS Y ANÁLISIS
 
-Las respuestas a la preguntas que aparecen en el documento guía han sido respondidas y documentadas a lo largo de esta WIKI. Sin embargo, esta sección busca sintetizar de forma organizada las respuestas a estas preguntas.
+### Pregunta 1
 
-¿Qué comando TCP/IP debe utilizar (Para verificar la asignación de direcciones IP en cada una de las interfaces NIC de los PCs)? 
-- Para ello se utilizo el comando "ipconfig /all" (Imagen 4).
+Evaluar el flujo bidireccional de datos generado al acceder a la página alojada en el servidor Web por los nodos terminales de las diferentes redes que conforman la topología de la Figura 1, utilizando el servicio DNS. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 
-¿Qué  comando  CISCO  debe utilizar (Verifique  que  se  hayan  creado  y  configurado  correctamente  las  VLANs)? 
-- Se utilizo el comando "show vlan brief" (Imagen 5).
+Para dar respuesta a esta pregunta se deve de utilziar la herramienta de simulacion que brinda cisco packet tracer. Sin haberlo encendido, se debe de ingresar a uno de los PC(en este caso el pc1) y desde el apartado de WEB Desktop ingresar al pagina mcs.net y oprimir el boton go. Al oprimirlo se podra obsrvar en el apartado de simulacion el request realizado por el PC1 hacia el servidor web. Este proceso consistio en 6 grandes pasos, siendo el primero la salida del reques hacia el Sw1. El cual al identificar que este request no pertenecia a la red de Campus lo mandaria directamente a su puerta de enlace, es decir al router de la Universidad. Una vez haya llegado el router se encargara de mandar el request al router ISP. Del router ISP se identificara que el request va dirigido a la lan de servidores y lo mandara al SW0. EL cual se encargar una vez identificado que es un request para la pagina web entrara al servidor de DNS y de este para fianlizar el proceso al servidor web. A pesar de ser complicado se le puede realizar un seguimiento a este por medio de la simulacion; como se puede observar a continuacion.
 
-Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? 
-- Se utilizo el comando "Ping" (Imagen 8).
 
-¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? 
-- Si tienen conectividad (Imagen 10). Esto, ya que se logro configurar exitosamente tanto la puerta de enlace como las VLANs en los Switches junto a sus puertos troncales y de acceso (numeral 3.2).
+![Imagen 46](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Request%20PC1%20Para%20el%20Servidor%20DNS.png)
+> Imagen 46 -Request PC1 al servidor web.
 
-¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué?
-- Si tienen conectividad (Imagen 9). Esto, ya que se logró configurar exitosamente tanto la puerta de enlace como las VLANs en los Switches junto a sus puertos troncales y de acceso (numeral 3.2). Además, también es un signo de que se asignaron exitosamente las direcciones IP de cada dispositivo según la tabla de direccionamiento. 
+![Imagen 47](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Reuqest%20PC1%20llega%20SW1.png)
+> Imagen 47 -Request PC1 llega al SW1.
 
-Verifique  que el  protocolo  STP  esté  configurado.  ¿Qué  comando  CISCO  debe utilizar? ¿Cuál  Switch  fue asignado como puenteraíz?¿Por qué?
-- Para verificar la información del protocolo STP utilizamos el comando "show spanning-tree" en el switch 1. Con la información dada a partir de ejecutar el comando, podemos saber que el switch 1 fue asignado como puente raíz ya que hay un mensaje explicito que lo afirma (Imagen 10). Esto debido al análisis de 2 ítems o características, las cuales son la prioridad y MAC address buscando el valor mas bajo.
+![Imagen 48](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Request%20PC1%20llega%20al%20Router%20Universidad.png)
+> Imagen 48 -Request PC1 llega al Router Universidad.
 
-![Imagen 46](https://github.com/Sloac21/WikiLab3/blob/b7dc2d59e29ea4f71fdaf880311a7c6f26cbf8ac/Imagen%2011%20Redes.png)
-> Imagen 46 - Comando show spanning-tree SW1.
+![Imagen 49](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Request%20PC1%20llega%20al%20Router%20ISP.png)
+> Imagen 49 -Request PC1 llega al Router ISP.
 
-Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
-- Para acceder a telnet se usara el comando "telnet _ip address_" de esta forma podremos acceder y configurar un router o switch remotamente (Imagen 12).
+![Imagen 50](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Request%20PC1%20llega%20al%20Sw0.png)
+> Imagen 50 -Request PC1 llega al Router SW0.
 
-![Imagen 47](https://github.com/Sloac21/WikiLab3/blob/35bf35c655bcf51bc9e1df4f16e1a07c0b671d29/Imagen%2012%20Redes.png)
-> Imagen 47 - Telnet desde PC0 hacia Sw1.
+![Imagen 51](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Request%20PC1%20llega%20al%20Servidor%20DNS.png)
+> Imagen 51 -Request PC1 llega al servidor DNS.
 
-Finalmente, se utilizo la herramienta de simulación (Imagen 13) para analizar y ver de una manera mas detallada los protocolos al momento de generar trafico. En este caso centrándonos en los protocolos STP y ARP. 
+### Pregunta 2
 
-![Imagen 48](https://github.com/Sloac21/WikiLab3/blob/6d49a5ddeaa86b70e508d3d59f29f490bd20ef31/Imagen%2013%20Redes.png)
-> Imagen 48 - Herramienta de simulación.
+Evaluar el flujo bidireccional de datos generado al acceder desde los nodos terminales, tipo smartphone y Laptop pertenecientes a la LAN Mi Casa “Inteligente”, a la interfaz gráfica de gestión de los dispositivos de Internet de las Cosas que se incluyen en Mi Casa “Inteligente”. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 
-El protocolo STP fue configurado para evitar los bucles en la red, este protocolo lo podemos ver activo al momento de ejecutar, por ejemplo, el comando ping desde alguno de los dispositivos asegurando de esta forma un trafico ideal de la información y los datos. Por otro lado el protocolo ARP también lo logramos ver presente al momento de intentar mandar un mensaje, mas específicamente en este ejemplo el router realiza el protocolo ARP para solicitar la dirección física del dispositivo al cual le quiere enviar el mensaje. Esto se puede ver claramente en la Imagen 13 en donde se construye y se envía una petición por el puerto fa0/1 del R1.
+Similar a la anterio pregunta, para dar respuesta a esta pregunta se deve de utilziar la herramienta de simulacion que brinda cisco packet tracer. En este caso una vez abierta la herramienta del simulador se devera de utilziar uno de los dispositivos conenctados al HOME GATEAWAY dee la LAN Mi Casa Inteligente e ingresar al IoT monitor desde la misma. Una vez se pueda observar el request en el simulador se le puede dar inicio al mismo para observar su comportamiento. Este saldra del laptop0 y se dirigira al HOME GATEAWAY donde le dara salida al request al cloud(internet). Una vez llegue al internet volvera al HOME GATEAWAY donde se encargara de mandarale individualmete a cada uno de los dispositivos IoT el request realizado por el laptop0, con el fin de dar conexion y acceso al mismo para poder controlarlos de manera inalambrica. Como se puede observar a continuacion.
 
-![Imagen 49](https://github.com/Sloac21/WikiLab3/blob/e8e23f8edf4d37d58d248968038ff67de4cbc0ef/Imagen%2014%20Redes.png)
-> Imagen 49 - Modelo OSI.
+![Imagen 52](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Laptop0%20Request%20llega%20IoT%20Monitor.png)
+> Imagen 52 -Request laptop 0 al IoT monitor.
+
+![Imagen 53](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Laptop0%20Request%20llega%20al%20HOME%20GATEAWAY.png)
+> Imagen 53 -Request laptop0 llega al HOME GATEAWAY.
+
+![Imagen 54](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Laptop0%20Request%20llega%20al%20HOME%20GATEAWAY%20y%20manda%20TCP%20a%20los%20dispo%20IoT.png)
+> Imagen 54 -Request laptop0 llega al HOME GATEAWAY desde el internet y manda TCP a los dispositivos IoT .
+
+### Pregunta 3
+
+Evaluar el flujo bidireccional de datos generado por los PCs de la red “Campus” al ejecutar el script cliente basado en socket TCP y al conectarse con el servidor socket-TCP corriendo en el Servidor Web. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
+
+Para finalizar, Para dar respuesta a esta pregunta se deve de utilziar la herramienta de simulacion que brinda cisco packet tracer. Antes de darle incio al mismo se deve de abrir el PC0 y el servidor Web y entrar en ambos al apartado de programing. EN este ya se encontrar programado el protocolo Socket y se devera de poner a correr ambos al mismo tiempo. Una vez se puedan observar ambos en la simulacion se le puede dar inicio a la misma. El  proceso que serguiran ambos dispositivos es salir de sus redes LAN y lograr llegar a su respectivo destino para poder realizar la comunicacion y comprobacion de la conectividad entre ambos. Por el lado del PC0, su recorrido sera SW1, router universidad, router ISP y SW0. Por el, contrario el Servidor WEB seguira el mismo camino pero de manera contraria. SW0, router ISP, router UNiversidad, SW1. En este caso se realzio un pequeño segimiento de ambos procesos.
+
+![Imagen 55](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Socket%20PC-Servidor%20Web.png)
+> Imagen 55 -Soquet PC y Servidor WEB.
+
+![Imagen 56](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Socket%20Servidor%20SW1.png)
+> Imagen 56 -Soquet Servidor SW0.
+
+![Imagen 57](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Socket%20servidor%20llega%20al%20Router%20ISP.png)
+> Imagen 57 -Soquet Servidor ISP.
+
+![Imagen 58](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Socket%20PC%20llega%20al%20SW1.png)
+> Imagen 58 -Soquet PC0 SW1.
+
+![Imagen 59](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Socket%20PC%20llega%20al%20router%20U.png)
+> Imagen 59 -Soquet PC0 Router Universidad.
+
 
 ***
 ## 5. Retos y Recomendaciones del grupo de trabajo
