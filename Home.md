@@ -92,11 +92,12 @@ Para la conexión de la red de los dispositivos inalámbricos en la red "Campus"
 ![Imagen 7](https://github.com/Sloac21/ProyectoFinalRedes/blob/a85589f31d9ef9a59c022fddb0ca2e6cdde64274/Login%20Controlador.png)
 > Imagen 7 - Ingreso por HTTPS.
 
-#### 3.1.3 Configuración access points
+#### 3.1.3 Configuración hosts
 
-#### 3.1.4 Configuración hosts
 
-#### 3.1.5 Configuración servidores
+Gracias a la configuracion del servidor DHCP la configuracion de los Host consiste en un proceso sumamante facil. Por el lado de los PCs basta con simplemente seleccionar la opcion de DHCP en config, esto para que su informacion de direccionamiento sea asignada dinamicamente por el servidor. Por otro lado, para los dispositivos Wireless el proceso consiste en acceder a la seccion de config -> Wireless0 y ahi configurar el SSID (nombre de la WLAN a la que nos queremos conectar) y seleccionar el tipo de autenticacion (WPA/WPA-2) para ingresar la clave que en este caso es Cisco123. Finalmente cabe recalcar que para las laptops se debe realizar un proceso adicional que consiste en la implementacion del modulo WPC300N para permitir la coneccion Wireless.
+
+#### 3.1.4 Configuración servidores
 
 
 Para verificar que se asignó esta información de manera correcta a aquellos dispositivos configurados manualmente, se hizo uso de la tabla de subneteo para asignar la información correspondiente a cada uno es el apartado "config", para luego hacer una comparación y rectificar que dicha información fuera igual a la existente en la tabla de subneteo.
