@@ -64,7 +64,7 @@ A partir del subneteo realizado y de tomar en cuenta la tabla de asignaciones VL
 
 Adicionalmente, el grupo encontro pertinente desarrollar una tabla adicional indicando las direcciones asignadas a cada una de las interfaces y subinterfaces de los routers, ademas de indicar a que red pertenecen, disponible en la Imagen 5.
 
-![Image 5](https://github.com/Sloac21/ProyectoFinalRedes/blob/main/Tabla%20direccionamiento.png)
+![Image 5](https://github.com/Sloac21/ProyectoFinalRedes/blob/main/reuterU-ISP.png)
 > Imagen 5 - Tabla IPs interfaces routers.
 
  
