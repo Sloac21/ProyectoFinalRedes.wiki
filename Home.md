@@ -94,11 +94,9 @@ Para la conexión de la red de los dispositivos inalámbricos en la red "Campus"
 
 #### 3.1.3 Configuración hosts
 
-
-Gracias a la configuracion del servidor DHCP la configuracion de los Host consiste en un proceso sumamante facil. Por el lado de los PCs basta con simplemente seleccionar la opcion de DHCP en config, esto para que su informacion de direccionamiento sea asignada dinamicamente por el servidor. Por otro lado, para los dispositivos Wireless el proceso consiste en acceder a la seccion de config -> Wireless0 y ahi configurar el SSID (nombre de la WLAN a la que nos queremos conectar) y seleccionar el tipo de autenticacion (WPA/WPA-2) para ingresar la clave que en este caso es Cisco123. Finalmente cabe recalcar que para las laptops se debe realizar un proceso adicional que consiste en la implementacion del modulo WPC300N para permitir la coneccion Wireless.
+Gracias a la configuración del servidor DHCP la configuración de los Host consiste en un proceso sumamente fácil. Por el lado de los PC's basta con simplemente seleccionar la opción de DHCP en "config", esto para que su información de direccionamiento sea asignada dinámicamente por el servidor. Por otro lado, para los dispositivos Wireless el proceso consiste en acceder a la sección de "config" -> Wireless0 y ahí configurar el SSID (nombre de la WLAN a la que nos queremos conectar) y seleccionar el tipo de autenticación (WPA/WPA-2) para ingresar la clave que en este caso es Cisco123. Finalmente cabe recalcar que para las laptops se debe realizar un proceso adicional que consiste en la implementación del modulo WPC300N para permitir la conexión Wireless.
 
 #### 3.1.4 Configuración servidores
-
 
 Para verificar que se asignó esta información de manera correcta a aquellos dispositivos configurados manualmente, se hizo uso de la tabla de subneteo para asignar la información correspondiente a cada uno es el apartado "config", para luego hacer una comparación y rectificar que dicha información fuera igual a la existente en la tabla de subneteo.
 
@@ -164,7 +162,7 @@ Una vez realizada la configuración básica del servidor DHCP se debe de acceder
 
 #### 3.2.3 Configuración Avanzada Lan servidores
 
-Una vez realizada la configuración básica de los servidores DNS y WEB se puede dar paso a la configuración avanzada. EL primer paso es entrar al apartado se servicios del servidor WEB y activar el apartado HTTP (puerto 80) y desactivar el apartado HTTPS. Una vez hecha esta activación se deberá subir los archivos HTML, CSS y imágenes utilizadas para la pagina WEB hecha.
+Una vez realizada la configuración básica de los servidores DNS y WEB se puede dar paso a la configuración avanzada. El primer paso es entrar al apartado se servicios del servidor WEB y activar el apartado HTTP (puerto 80) y desactivar el apartado HTTPS. Una vez hecha esta activación se deberá subir los archivos HTML, CSS y imágenes utilizadas para la pagina WEB hecha.
 
 ![Imagen 22](https://github.com/Sloac21/ProyectoFinalRedes/blob/1e2e45a77ed42ced79435e156b0a32c8a575f97d/Config%20Avanzada%20Servidor%20WEB.png)
 > Imagen 22 -Configuración Servidor WEB.
@@ -181,12 +179,12 @@ Finalizada la configuración del servidor WEB se debe de configurar el servidor 
 Para la configuración avanzada de Mi casa Inteligente y que funcionaran los dispositivos Iot se tuvo que realizar varios pasos para su correcto funcionamiento. El primer paso consistía en la configuración del HomeGateaway, el cual es el dispositivo central y más importante para la funcionalidad. Dado que es al cual se le conectarán de manera inalámbrica los dispositivos Iot y host, al igual, que el dispositivo que les dará salida al cloud (internet) a dichos elementos. Es por esta razón que el Homegateaway se le configuraron dos informaciones de direccionamiento una para la comunicación con el internet y la otra para la comunicación entre la misma LAN en el apartado de "config" respectivo.
 
 ![Imagen 24](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20LAN.png)
-> Imagen 24 -Configuración LAN Homegateaway.
+> Imagen 24 - Configuración LAN Homegateaway.
 
 ![Imagen 25](https://github.com/Sloac21/ProyectoFinalRedes/blob/2294a2ab2b8a10c4e3d84716a65de1e069e0c292/Config%20Avanzada%20HG%20Internet.png)
-> Imagen 25 -Configuración Internet Homegateway.
+> Imagen 25 - Configuración Internet Homegateway.
 
-Al finalizar esta conexión se hace pertinente configurar en el apartado de config-->Wireless el SSID, el alcance del Homegateaway y el modo de autenticación (contraseña utilizada para ingresar el dispositivo). En este caso se decidió utilizar una cobertura de 500 metros y una autenticación de WPA2-PSK siendo la contraseña "cisco123"
+Al finalizar esta conexión se hace pertinente configurar en el apartado de "config" --> Wireless el SSID, el alcance del Homegateaway y el modo de autenticación (contraseña utilizada para ingresar el dispositivo). En este caso se decidió utilizar una cobertura de 500 metros y una autenticación de WPA2-PSK siendo la contraseña "cisco123"
 
 ![Imagen 26](https://github.com/Sloac21/ProyectoFinalRedes/blob/e831b29f277c158068d781169c4482213ebd1c7e/Config%20Avanzada%20HG%20wireless.png)
 > Imagen 26 -Configuración Wireless.
@@ -205,7 +203,7 @@ Una vez realizada la conexión del Home gateaway es pertinente que el siguiente 
 
 ###### 3.2.4.3 Configuración Host
 
-Para la configuración de los host se deberá de configurar de manera muy similar a los dispositivos IoT ya que es necesario ingresar a cada uno de ellos y en el apartado de config--> Wireless configurar el SSID para que coincida con el del Home Gateaway, al igual que la autenticación WPA2-PSk y la contraseña "cisco123". El host pc se deberá de conectar por medio de un cable fast ethernet al Home Gateaway y en la configuración del mismo se deberá hacer la comprobación de que que su puerta de enlace sea la del Home Gateaway.
+Para la configuración de los host se deberá de configurar de manera muy similar a los dispositivos IoT ya que es necesario ingresar a cada uno de ellos y en el apartado de config--> Wireless configurar el SSID para que coincida con el del Home Gateaway, al igual que la autenticación WPA2-PSk y la contraseña "cisco123". El host pc se deberá de conectar por medio de un cable fast ethernet al Home Gateaway y en la configuración del mismo se deberá hacer la comprobación de que su puerta de enlace sea la del Home Gateaway.
 
 ![Imagen 29](https://github.com/Sloac21/ProyectoFinalRedes/blob/f925e98d383dce05bef76ac3cfeeb46d856060e4/Config%20Avanzada%20Laptop.png)
 > Imagen 29 -Ejemplo configuración Host.
@@ -221,17 +219,17 @@ Para la configuración del Cloud el cual actúa como la representación del inte
 
 ##### 3.2.6.1 Per Vlan Rapid Spanning Tree
 
-Para configurar el protocolo Per Valn Rapid Spanning Tree e evitar los loops a la hora de la comunicacion entres los Switches y que estos sean capaces de bloquear una Vlan si cerrase completamente. Se debe de seguir los siguientes comandos.
+Para configurar el protocolo Per Valn Rapid Spanning Tree e evitar los loops a la hora de la comunicación entres los Switches y que estos sean capaces de bloquear una Vlan si cerrase completamente. Se debe de seguir los siguientes comandos.
 
 switch# configure terminal
 switch(config)# spanning-tree mode rapid-pvst
 switch(config)# spanning-tree vlan-range
 
-Cabe aclarar que para el comando Vlan-range utilizamos desde la vlan 20 a la 99 con el fin de evitar los loops en la comunicacion y bloquear las Vlans nesesarias/utilizadas.
+Cabe aclarar que para el comando Vlan-range utilizamos desde la vlan 20 a la 99 con el fin de evitar los loops en la comunicación y bloquear las Vlans necesarias/utilizadas.
 
 ##### 3.2.6.2 RIPv2
 
-Para configurar los router para que soportaran el enrutamiento RIPV2 se tuvo que realizar los siguientes pasos. El primero siendo ingresar al router e ingresar al command line interface donde por medio del comando show ip route se nos desplegara las redes que están conectadas directamente al router; estas se pueden identificar con el identificador "C". Una vez identificadas estas redes utilizando los siguientes comandos podremos activar el RIPV2.
+Para configurar los router para que soportaran el enrutamiento RIPV2 se tuvo que realizar los siguientes pasos. El primero siendo ingresar al router e ingresar al command line interface donde por medio del comando show ip route se nos desplegará las redes que están conectadas directamente al router; estas se pueden identificar con el identificador "C". Una vez identificadas estas redes utilizando los siguientes comandos podremos activar el RIPV2.
 
 Router rip
 
@@ -244,97 +242,97 @@ Este proceso de deberá realizar en cada unos de los router que requieran soport
 ![Imagen 31](https://github.com/Sloac21/ProyectoFinalRedes/blob/807aa16d53a9e1e577983ec4c55fc3580929b8f5/Config%20Avanzada%20Ip%20Route.png)
 > Imagen 31 -Ejemplo configuración RIPV2 en un Router.
 
-En este caso del ejemplo (Imagen20), el paso a paso a seguir seria: show ip route, observar las redes conectadas con el identificador "C" y proceder a utilizar los comandos: Router rip, version 2, network 11.130.3.0, network... hasta haber completado todas las redes requeridas. Una vez realizado este proceso en los routers estos se encargaran de intercambiar información entre ellos sobres las redes disponibles en cada uno de ellos.
+En este caso del ejemplo (Imagen20), el paso a paso a seguir seria: show ip route, observar las redes conectadas con el identificador "C" y proceder a utilizar los comandos: Router rip, version 2, network 11.130.3.0, network... hasta haber completado todas las redes requeridas. Una vez realizado este proceso en los routers estos se encargarán de intercambiar información entre ellos sobres las redes disponibles en cada uno de ellos.
 
 ### 3.4 Verificación General 
 
-#### 3.4.1 Verificacion configuracion routers y switches
+#### 3.4.1 Verificación configuración routers y switches
 
-Para coprobar que la configuracion de los routers y switche fuera correcta se utilizo la Comand line Interface. Para verficar la correcta configuracion de los routers se utilizo el comando "show running-config" y comparar con la tabla de subneteo para verificar su correcta asignacion de informacion.
+Para comprobar que la configuración de los routers y switches fuera correcta se utilizo la Command line Interface. Para verificar la correcta configuración de los routers se utilizo el comando "show running-config" y comparar con la tabla de subneteo para verificar su correcta asignación de información.
 
 ![Imagen 32](https://github.com/Sloac21/ProyectoFinalRedes/blob/e6b63e50afb16816ff68c601e37df1771856160c/Verificacion%20Info%20Direccionamiento%20Sw.png)
-> Imagen 32 -Verifiacion Informacion de direccionamiento SW.
+> Imagen 32 -Verificación Información de direccionamiento SW.
 
 ![Imagen 33](https://github.com/Sloac21/ProyectoFinalRedes/blob/e6b63e50afb16816ff68c601e37df1771856160c/Verificacion%20Info%20Direccionamiento%20Router.png)
-> Imagen 33 -Verifiacion Informacion de direccionamiento Router.
+> Imagen 33 -Verifiación Información de direccionamiento Router.
 
-#### 3.4.2 Verificacion DHCP
+#### 3.4.2 Verificación DHCP
 
-Para comprobar el correcto funcionamiento del protocolo DHCP, se reviso meticulosamente que aquellos dispositivos que debian de tener su informacion de direccionamiento dada por este protocolo lo tuvieran y que essta tuviera sentido. Es decir que tuviera asignada la direccion IP de manera correcta y perteneciese a la VLan si es que pertenecia a alguna de ellas. Que las puerta de enlace fuera la indicada, al igual, que la mascara de subred entre otra informacion de direccionamiento.
+Para comprobar el correcto funcionamiento del protocolo DHCP, se revisó meticulosamente que aquellos dispositivos que debían tener su información de direccionamiento dada por este protocolo lo tuvieran y que esta tuviera sentido. Es decir que tuviera asignada la dirección IP de manera correcta y perteneciese a la VLan si es que pertenecía a alguna de ellas. Que las puertas de enlace fuera la indicada, al igual, que la mascara de subred entre otra información de direccionamiento.
 
 ![Imagen 34](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20PC.png)
-> Imagen 34 -Verifiacion Informacion de direccionamiento DHCP PC.
+> Imagen 34 -Verifiación Información de direccionamiento DHCP PC.
 
-#### 3.4.3 Verificacion asignacion Vlans
+#### 3.4.3 Verificación asignación Vlans
 
-Para verificar la correcta asignacion de las Vlans se utilizo el comando "show vlans brief" en los switches y se comparo la asignacion de los puertos a cada vlan con la tabla de asiganciones otorgada en el documento guia. Ademas, se comprobo su correcta asignacion en el servidor DHCP en el apartado de servicios para que asi cada uno de los dispositivos terminales que se encontrasen en cada una de las vlans tuvieran una informacion de direccionamiento correcta y acorde con la vlan a la que pertenecen.
+Para verificar la correcta asignación de las Vlans se utilizó el comando "show vlans brief" en los switches y se comparó la asignación de los puertos a cada vlan con la tabla de asignaciones otorgada en el documento guía. Además, se comprobó su correcta asignación en el servidor DHCP en el apartado de servicios para que así cada uno de los dispositivos terminales que se encontrasen en cada una de las vlans tuvieran una información de direccionamiento correcta y acorde con la vlan a la que pertenecen.
 
 ![Imagen 35](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Vlan%20SW.png)
-> Imagen 35 -Verificacion Vlans Switches.
+> Imagen 35 -Verificación Vlans Switches.
 
 ![Imagen 36](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Vlan%20servidores%20DHCP.png)
-> Imagen 36 -Verificacion Vlans Servidor DHCP.
+> Imagen 36 -Verificación Vlans Servidor DHCP.
 
-#### 3.4.4 Verificacion Conectividad Vlans
+#### 3.4.4 Verificación Conectividad Vlans
 
-###### 3.4.4.1 Conectiviad misma Vlan
+###### 3.4.4.1 Conectividad misma Vlan
 
-Con el fin de verificar la conenctividad entre mismas vlans se utilizo el comando "ping" en el apartado de Desktop y comand line. Con el fin de realizar un ping entre dos PC's pertenecientes a la misma Vlan.
+Con el fin de verificar la conectividad entre mismas vlans se utilizo el comando "ping" en el apartado de Desktop y command line. Con el fin de realizar un ping entre dos PC's pertenecientes a la misma Vlan.
 
 ![Imagen 37](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Ping%20Misma%20Vlan.png)
-> Imagen 37 -Verificacion conenctivida misma VLAN.
+> Imagen 37 -Verificación conectividad misma VLAN.
 
-###### 3.4.4.2 Conectiviad diferente Vlan
+###### 3.4.4.2 Conectividad diferente Vlan
 
-Por el contrario, para comprobar la conenctividad entre diferentes Vlans se utilizo el comando "ping" en el apartado de Desktop y comand line. Con el fin de realizar un ping entre dos PC's pertenecientes a diferentes Vlans.
+Por el contrario, para comprobar la conectividad entre diferentes Vlans se utilizo el comando "ping" en el apartado de Desktop y command line. Con el fin de realizar un ping entre dos PC's pertenecientes a diferentes Vlans.
 
 ![Imagen 38](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Ping%20Diferente%20Vlan.jpg)
-> Imagen 38 -Verificacion conenctivida diferente VLAN.
+> Imagen 38 -Verificación conectividad diferente VLAN.
 
-#### 3.4.5 Verificacion Socket-TCP
+#### 3.4.5 Verificación Socket-TCP
 
-Para comprobar el Socket_TCP se deve ingresar al apartado de programacion de alguno de los dispositivos y correr el codigo realizdo y comprobar su correcto funcionamiento.
+Para comprobar el Socket_TCP se debe ingresar al apartado de programación de alguno de los dispositivos y correr el código realizado y comprobar su correcto funcionamiento.
 
 ![Imagen 39](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20Socket.jpg)
-> Imagen 39 -Verificacion Socket-TCP.
+> Imagen 39 - Verificación Socket-TCP.
 
-#### 3.4.6 Verificacion RIPV2
+#### 3.4.6 Verificación RIPV2
 
-Para verificar el correcto enrutamiento RIPV2 se deve de acceder al comand line interface y utilizar el comando show ip-route. Una vez corrido este comando se podra observar redes identificadas con "R", estas redes son la prueba que se configuro de manera correcta el RIPV2 ya que estas fueron aprendidas con Rip.
+Para verificar el correcto enrutamiento RIPV2 se debe de acceder al command line interface y utilizar el comando show ip-route. Una vez corrido este comando se podrá observar redes identificadas con "R", estas redes son la prueba que se configuro de manera correcta el RIPV2 ya que estas fueron aprendidas con Rip.
 
 ![Imagen 40](https://github.com/Sloac21/ProyectoFinalRedes/blob/4002f07501b7aebec8da783196a95a6a26745927/Verificacion%20RIPV2.png)
-> Imagen 40 -Verificacion RIPV2.
+> Imagen 40 - Verificación RIPV2.
 
-#### 3.4.7 Verificacion servidores WEB Y DNS
+#### 3.4.7 Verificación servidores WEB Y DNS
 
-Para comprobar el correcto funcionamiento de los servidores web y DNS es intentar ingresar a la pagina web(mcs.net) desde alguno de los pc. Si se logra acceder de manera correcta se puede concluir el correcto funcionamiento de ambos servidores.
+Para comprobar el correcto funcionamiento de los servidores web y DNS es intentar ingresar a la pagina web (mcs.net) desde alguno de los pc. Si se logra acceder de manera correcta se puede concluir el correcto funcionamiento de ambos servidores.
 
 ![Imagen 41](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Verificacion%20servidor%20web.png)
-> Imagen 41 -Verificacion Servidores WEB Y DNS.
+> Imagen 41 - Verificación Servidores WEB Y DNS.
 
-#### 3.4.8 Verificacion Acesso a gestion IoT
+#### 3.4.8 Verificación Acceso a gestión IoT
 
-Para verificar que los host de mi casa inteligente y dispositivos IoT fueron configurados de manera correcta se debe de realizar dos verifiaciones. La primera siendo entrar a algun de los dispositivos en el apartado de desktop-->IoT monitor y acceder a este utilziando el usuario y contraseña "admin". Si se logra ingresar de manera exitosa se puede deducir que es configuro de manera correcta el host. Ahora bien, en este apartado se puede comprobar si se configuraron de manera correcta los dispositivos Iot si todos aparecen en el IoT monitor.
+Para verificar que los host de mi casa inteligente y dispositivos IoT fueron configurados de manera correcta se debe realizar dos verificaciones. La primera siendo entrar a alguno de los dispositivos en el apartado de desktop-->IoT monitor y acceder a este utilizando el usuario y contraseña "admin". Si se logra ingresar de manera exitosa se puede deducir que es configuro de manera correcta el host. Ahora bien, en este apartado se puede comprobar si se configuraron de manera correcta los dispositivos Iot si todos aparecen en el IoT monitor.
 
 ![Imagen 42](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Ingreso%20IoT%20Monitor.png)
-> Imagen 42 -Ingreso IoT monitor.
+> Imagen 42 - Ingreso IoT monitor.
 
 ![Imagen 43](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Dispositivo%20IoT%20Monitor.png)
-> Imagen 43 -Dispositivos IoT en el Monitor.
+> Imagen 43 - Dispositivos IoT en el Monitor.
 
-#### 3.4.9 Verificacion controlar dispositivos IoT
+#### 3.4.9 Verificación controlar dispositivos IoT
 
 Para verificar el correcto funcionamiento del IoT en la casa inteligente es ingresar al IoT monitor y desde este controlar alguno de los dispositivos disponibles.
 
 ![Imagen 44](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Controlar%20dispositivos%20IoT%20.png)
-> Imagen 44 -Apertura garage IoT.
+> Imagen 44 - Apertura garage IoT.
 
-#### 3.4.10 Verificacion acceso a pagina WEB
+#### 3.4.10 Verificación acceso a pagina WEB
 
-Con el fin de verificar que todos los host pueden acceder a la pagina WEB se deve de acceder a web browser y buscar la pagina web mcs.net y verificar que se abra de manera correcta.
+Con el fin de verificar que todos los host pueden acceder a la pagina WEB se debe de acceder a web browser y buscar la página web mcs.net y verificar que se abra de manera correcta.
 
 ![Imagen 45](https://github.com/Sloac21/ProyectoFinalRedes/blob/cb772aa8d23174e6fbebd888d19c377bcc64ebb2/Verificacion%20Web%20IoT.png)
-> Imagen 45 -Verificacion pagina web.
+> Imagen 45 - Verificación página web.
 
 
 
@@ -345,62 +343,62 @@ Con el fin de verificar que todos los host pueden acceder a la pagina WEB se dev
 
 Evaluar el flujo bidireccional de datos generado al acceder a la página alojada en el servidor Web por los nodos terminales de las diferentes redes que conforman la topología de la Figura 1, utilizando el servicio DNS. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 
-Para dar respuesta a esta pregunta se deve de utilziar la herramienta de simulacion que brinda cisco packet tracer. Sin haberlo encendido, se debe de ingresar a uno de los PC(en este caso el pc1) y desde el apartado de WEB Desktop ingresar al pagina mcs.net y oprimir el boton go. Al oprimirlo se podra obsrvar en el apartado de simulacion el request realizado por el PC1 hacia el servidor web. Este proceso consistio en 6 grandes pasos, siendo el primero la salida del reques hacia el Sw1. El cual al identificar que este request no pertenecia a la red de Campus lo mandaria directamente a su puerta de enlace, es decir al router de la Universidad. Una vez haya llegado el router se encargara de mandar el request al router ISP. Del router ISP se identificara que el request va dirigido a la lan de servidores y lo mandara al SW0. EL cual se encargar una vez identificado que es un request para la pagina web entrara al servidor de DNS y de este para fianlizar el proceso al servidor web. A pesar de ser complicado se le puede realizar un seguimiento a este por medio de la simulacion; como se puede observar a continuacion.
+Para dar respuesta a esta pregunta se debe utilizar la herramienta de simulación que brinda cisco Packet Tracer. Sin haberlo encendido, se debe de ingresar a uno de los PC(en este caso el pc1) y desde el apartado de WEB Desktop ingresar al pagina mcs.net y oprimir el botón go. Al oprimirlo se podrá observar en el apartado de simulación el request realizado por el PC1 hacia el servidor web. Este proceso consistió en 6 grandes pasos, siendo el primero la salida del request hacia el Sw1. El cual al identificar que este request no pertenecía a la red de Campus lo mandaría directamente a su puerta de enlace, es decir al router de la Universidad. Una vez haya llegado el router se encargara de mandar el request al router ISP. Del router ISP se identificará que el request va dirigido a la lan de servidores y lo mandará al SW0. EL cual se encargará una vez identificado que es un request para la página web entrara al servidor de DNS y de este para finalizar el proceso al servidor web. A pesar de ser complicado se le puede realizar un seguimiento a este por medio de la simulación; como se puede observar a continuación.
 
 
 ![Imagen 46](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Request%20PC1%20Para%20el%20Servidor%20DNS.png)
-> Imagen 46 -Request PC1 al servidor web.
+> Imagen 46 - Request PC1 al servidor web.
 
 ![Imagen 47](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Reuqest%20PC1%20llega%20SW1.png)
-> Imagen 47 -Request PC1 llega al SW1.
+> Imagen 47 - Request PC1 llega al SW1.
 
 ![Imagen 48](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Request%20PC1%20llega%20al%20Router%20Universidad.png)
-> Imagen 48 -Request PC1 llega al Router Universidad.
+> Imagen 48 - Request PC1 llega al Router Universidad.
 
 ![Imagen 49](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Request%20PC1%20llega%20al%20Router%20ISP.png)
-> Imagen 49 -Request PC1 llega al Router ISP.
+> Imagen 49 - Request PC1 llega al Router ISP.
 
 ![Imagen 50](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Request%20PC1%20llega%20al%20Sw0.png)
-> Imagen 50 -Request PC1 llega al Router SW0.
+> Imagen 50 - Request PC1 llega al Router SW0.
 
 ![Imagen 51](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Request%20PC1%20llega%20al%20Servidor%20DNS.png)
-> Imagen 51 -Request PC1 llega al servidor DNS.
+> Imagen 51 - Request PC1 llega al servidor DNS.
 
 ### 4.2 Pregunta 2
 
 Evaluar el flujo bidireccional de datos generado al acceder desde los nodos terminales, tipo smartphone y Laptop pertenecientes a la LAN Mi Casa “Inteligente”, a la interfaz gráfica de gestión de los dispositivos de Internet de las Cosas que se incluyen en Mi Casa “Inteligente”. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 
-Similar a la anterio pregunta, para dar respuesta a esta pregunta se deve de utilziar la herramienta de simulacion que brinda cisco packet tracer. En este caso una vez abierta la herramienta del simulador se devera de utilziar uno de los dispositivos conenctados al HOME GATEAWAY dee la LAN Mi Casa Inteligente e ingresar al IoT monitor desde la misma. Una vez se pueda observar el request en el simulador se le puede dar inicio al mismo para observar su comportamiento. Este saldra del laptop0 y se dirigira al HOME GATEAWAY donde le dara salida al request al cloud(internet). Una vez llegue al internet volvera al HOME GATEAWAY donde se encargara de mandarale individualmete a cada uno de los dispositivos IoT el request realizado por el laptop0, con el fin de dar conexion y acceso al mismo para poder controlarlos de manera inalambrica. Como se puede observar a continuacion.
+Similar a la anterior pregunta, para dar respuesta a esta pregunta se debe de utilizar la herramienta de simulación que brinda cisco Packet Tracer. En este caso una vez abierta la herramienta del simulador se deberá de utilizar uno de los dispositivos conectados al HOME GATEAWAY de la LAN Mi Casa Inteligente e ingresar al IoT monitor desde la misma. Una vez se pueda observar el request en el simulador se le puede dar inicio al mismo para observar su comportamiento. Este saldrá del laptop0 y se dirigirá al HOME GATEAWAY donde le dará salida al request al cloud (internet). Una vez llegue al internet volverá al HOME GATEAWAY donde se encargara de mandarle individualmente a cada uno de los dispositivos IoT el request realizado por el laptop0, con el fin de dar conexión y acceso al mismo para poder controlarlos de manera inalámbrica. Como se puede observar a continuación.
 
 ![Imagen 52](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Laptop0%20Request%20llega%20IoT%20Monitor.png)
-> Imagen 52 -Request laptop 0 al IoT monitor.
+> Imagen 52 - Request laptop 0 al IoT monitor.
 
 ![Imagen 53](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Laptop0%20Request%20llega%20al%20HOME%20GATEAWAY.png)
-> Imagen 53 -Request laptop0 llega al HOME GATEAWAY.
+> Imagen 53 - Request laptop0 llega al HOME GATEAWAY.
 
 ![Imagen 54](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Laptop0%20Request%20llega%20al%20HOME%20GATEAWAY%20y%20manda%20TCP%20a%20los%20dispo%20IoT.png)
-> Imagen 54 -Request laptop0 llega al HOME GATEAWAY desde el internet y manda TCP a los dispositivos IoT .
+> Imagen 54 - Request laptop0 llega al HOME GATEAWAY desde el internet y manda TCP a los dispositivos IoT .
 
 ### 4.3 Pregunta 3
 
 Evaluar el flujo bidireccional de datos generado por los PCs de la red “Campus” al ejecutar el script cliente basado en socket TCP y al conectarse con el servidor socket-TCP corriendo en el Servidor Web. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 
-Para finalizar, Para dar respuesta a esta pregunta se deve de utilziar la herramienta de simulacion que brinda cisco packet tracer. Antes de darle incio al mismo se deve de abrir el PC0 y el servidor Web y entrar en ambos al apartado de programing. EN este ya se encontrar programado el protocolo Socket y se devera de poner a correr ambos al mismo tiempo. Una vez se puedan observar ambos en la simulacion se le puede dar inicio a la misma. El  proceso que serguiran ambos dispositivos es salir de sus redes LAN y lograr llegar a su respectivo destino para poder realizar la comunicacion y comprobacion de la conectividad entre ambos. Por el lado del PC0, su recorrido sera SW1, router universidad, router ISP y SW0. Por el, contrario el Servidor WEB seguira el mismo camino pero de manera contraria. SW0, router ISP, router UNiversidad, SW1. En este caso se realzio un pequeño segimiento de ambos procesos.
+Para finalizar, Para dar respuesta a esta pregunta se debe utilizar la herramienta de simulación que brinda cisco Pcket Tracer. Antes de darle inicio al mismo se debe de abrir el PC0 y el servidor Web y entrar en ambos al apartado de programming. EN este ya se encontrar programado el protocolo Socket y se deberá de poner a correr ambos al mismo tiempo. Una vez se puedan observar ambos en la simulación se le puede dar inicio a la misma. El  proceso que seguirán ambos dispositivos es salir de sus redes LAN y lograr llegar a su respectivo destino para poder realizar la comunicación y comprobación de la conectividad entre ambos. Por el lado del PC0, su recorrido será SW1, router universidad, router ISP y SW0. Por el, contrario el Servidor WEB seguirá el mismo camino pero de manera contraria. SW0, router ISP, router Universidad, SW1. En este caso se realizó un pequeño seguimiento de ambos procesos.
 
 ![Imagen 55](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Socket%20PC-Servidor%20Web.png)
-> Imagen 55 -Soquet PC y Servidor WEB.
+> Imagen 55 - Soquet PC y Servidor WEB.
 
 ![Imagen 56](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Socket%20Servidor%20SW1.png)
-> Imagen 56 -Soquet Servidor SW0.
+> Imagen 56 - Soquet Servidor SW0.
 
 ![Imagen 57](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Socket%20servidor%20llega%20al%20Router%20ISP.png)
-> Imagen 57 -Soquet Servidor ISP.
+> Imagen 57 - Soquet Servidor ISP.
 
 ![Imagen 58](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Socket%20PC%20llega%20al%20SW1.png)
-> Imagen 58 -Soquet PC0 SW1.
+> Imagen 58 - Soquet PC0 SW1.
 
 ![Imagen 59](https://github.com/Sloac21/ProyectoFinalRedes/blob/a35a30f2cfb4f7f927efe06dae823f5de9220775/Socket%20PC%20llega%20al%20router%20U.png)
-> Imagen 59 -Soquet PC0 Router Universidad.
+> Imagen 59 - Soquet PC0 Router Universidad.
 
 
 ***
@@ -408,7 +406,7 @@ Para finalizar, Para dar respuesta a esta pregunta se deve de utilziar la herram
 
 
 
-El reto más relevante se vio relacionado con el subneteo. Esto principalmente debido a que existen muchas diferentes opciones y métodos de llevar este proceso a cabo, por lo que evaluar todas las posibles opciones de subneteo, revisarlas detalladamente para luego filtrar hasta llegar a la opción más eficiente fue el reto para esta práctica de laboratorio. Cabe resaltar que gracias a las prácticas anteriores hacer todo el montaje y las configuraciones no fue de mayor complejidad, por lo cual no hubo retos nuevos con respecto a esta etapa sino que esta se complio sin pasar por ninguna complicación.
+El reto más relevante se vio relacionado con el subneteo. Esto principalmente debido a que existen muchas diferentes opciones y métodos de llevar este proceso a cabo, por lo que evaluar todas las posibles opciones de subneteo, revisarlas detalladamente para luego filtrar hasta llegar a la opción más eficiente fue el reto para esta práctica de laboratorio. Cabe resaltar que gracias a las prácticas anteriores hacer todo el montaje y las configuraciones no fue de mayor complejidad, por lo cual no hubo retos nuevos con respecto a esta etapa sino que esta se cumplió sin pasar por ninguna complicación.
 
 Por último, pero no menos importante, el grupo de trabajo cuenta con varias recomendaciones para todo el que tenga el gusto o la necesidad de usar este informe de proyecto final como inspiración o guía de trabajo. Como recomendaciones generales el grupo de trabajo invita a que a la hora de realizar trabajos como este, es importante ser muy meticuloso y/o detallista en las adiciones, cambios, etc que se le hagan a la topología de trabajo; es importante llevar un orden establecido, ser coherente en las conexiones entre dispositivos y llevar un correcto seguimiento de la información que se maneje (como pueden ser las IP, tablas de direccionamiento, Vlans, etc). Esto es muy importante ya que además de ahorrar tiempo valioso, permitió al grupo de trabajo poder reconocer cada aspecto de la topología y el proyecto en caso de una falla o algún tipo de contratiempo. La buena organización de estos aspectos sirvió para poder dar rápida corrección o solución a cualquier problema, comando mal escrito, dirección mal ingresada y demás, existente en la topología.
 
