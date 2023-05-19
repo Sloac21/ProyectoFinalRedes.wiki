@@ -120,7 +120,7 @@ Para verificar que la información de direccionamiento por DHCP estuviera asigna
 
 ### 3.2 Configuración avanzada y creación de VLANs.
 
-#### 3.2.1 Configuración avanzada (Wireless) controlador y access point
+#### 3.2.1 Configuración avanzada (Wireless) controlador y access point [4]
 
 Para la configuración avanzada del controlador, una vez ingresada la información del login y hecho este en la plataforma, se abrirá la herramienta para la configuración avanzada del controlador.
 
@@ -426,5 +426,7 @@ En síntesis, el exitoso montaje y simulación de la sala de red LAN fue clave p
 
 [3] "Cisco Packet Tracer - Skills for All". skillsforall. https://skillsforall.com/learningcollections/cisco-packet-tracer (accedido el 3 de abril de 2023).
 
-[4] Proceso subneteo
-https://github.com/Sloac21/WikiLab3/blob/b052f2f4e96bf86e157b9e5d871896803b726220/Imagen%203%20Redes.jpg
+[4] Video Configuracion Wireless LAN Controller
+C. Augusto, “Configure Cisco 3504 Wireless LAN Controller (WLC) with VLANs,” YouTube. Mar. 06, 2021. Accessed: May 19, 2023. [YouTube Video]. Available: https://www.youtube.com/watch?v=bN8Rh6-QjEY
+‌
+
